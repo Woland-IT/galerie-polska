@@ -1,0 +1,743 @@
+{
+  "cities": [
+    {
+      "id": "warszawa",
+      "name": "Warszawa",
+      "localities": [
+        "Warszawa"
+      ]
+    },
+    {
+      "id": "krakow",
+      "name": "Kraków",
+      "localities": [
+        "Kraków"
+      ]
+    },
+    {
+      "id": "wroclaw",
+      "name": "Wrocław",
+      "localities": [
+        "Wrocław"
+      ]
+    },
+    {
+      "id": "lodz",
+      "name": "Łódź",
+      "localities": [
+        "Łódź"
+      ]
+    },
+    {
+      "id": "poznan",
+      "name": "Poznań",
+      "localities": [
+        "Poznań"
+      ]
+    },
+    {
+      "id": "trojmiasto",
+      "name": "Trójmiasto",
+      "localities": [
+        "Gdańsk",
+        "Gdynia",
+        "Sopot"
+      ]
+    },
+    {
+      "id": "katowice",
+      "name": "Katowice i okolice",
+      "localities": [
+        "Katowice",
+        "Chorzów",
+        "Bytom",
+        "Sosnowiec",
+        "Gliwice",
+        "Zabrze",
+        "Ruda Śląska",
+        "Siemianowice Śląskie",
+        "Świętochłowice",
+        "Mysłowice",
+        "Piekary Śląskie",
+        "Dąbrowa Górnicza",
+        "Będzin",
+        "Tychy",
+        "Czeladź"
+      ]
+    },
+    {
+      "id": "szczecin",
+      "name": "Szczecin",
+      "localities": [
+        "Szczecin"
+      ]
+    }
+  ],
+  "galleries": [
+    {
+      "id": "zacheta",
+      "name": "Zachęta – Narodowa Galeria Sztuki",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "publiczna",
+      "address": "pl. Małachowskiego 3",
+      "url": "https://zacheta.art.pl/",
+      "aliases": [
+        "Zachęta",
+        "Zachęta Narodowa Galeria Sztuki",
+        "Narodowa Galeria Sztuki"
+      ]
+    },
+    {
+      "id": "mpz",
+      "name": "Miejsce Projektów Zachęty",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "publiczna",
+      "address": "ul. Gałczyńskiego 3",
+      "url": "https://zacheta.art.pl/",
+      "aliases": [
+        "MPZ",
+        "Miejsce Projektów Zachęty"
+      ]
+    },
+    {
+      "id": "foksal",
+      "name": "Galeria Foksal",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "publiczna",
+      "address": "ul. Foksal 1/4",
+      "url": "https://www.galeriafoksal.pl/",
+      "aliases": [
+        "Galeria Foksal"
+      ]
+    },
+    {
+      "id": "fgf",
+      "name": "Fundacja Galerii Foksal",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "niezależna",
+      "address": "ul. Górskiego 1A",
+      "url": "https://foksalgalleryfoundation.com/pl",
+      "aliases": [
+        "FGF",
+        "Foksal Gallery Foundation",
+        "Fundacja Galerii Foksal"
+      ]
+    },
+    {
+      "id": "raster",
+      "name": "Raster",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Wspólna 63",
+      "url": "https://rastergallery.com/",
+      "aliases": [
+        "Galeria Raster",
+        "Raster Gallery"
+      ]
+    },
+    {
+      "id": "leto",
+      "name": "Galeria Leto",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Dzielna 5",
+      "url": "https://www.leto.pl/pl/",
+      "aliases": [
+        "LETO",
+        "LETO Gallery",
+        "Leto"
+      ]
+    },
+    {
+      "id": "piktogram",
+      "name": "Piktogram",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Górskiego 4",
+      "url": "https://piktogram.org/pl/",
+      "aliases": [
+        "Bureau of Loose Associations",
+        "Piktogram/BLA"
+      ]
+    },
+    {
+      "id": "kordegarda",
+      "name": "Kordegarda. Galeria NCK",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "publiczna",
+      "address": "ul. Krakowskie Przedmieście 15",
+      "url": "https://nck.pl/kordegarda",
+      "aliases": [
+        "Kordegarda",
+        "Kordegarda. Galeria Narodowego Centrum Kultury"
+      ]
+    },
+    {
+      "id": "propaganda",
+      "name": "Propaganda",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Foksal 11",
+      "url": "https://www.prpgnd.net/",
+      "aliases": [
+        "PRPGND",
+        "Galeria Propaganda"
+      ]
+    },
+    {
+      "id": "asymetria",
+      "name": "Galeria Asymetria",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Jakubowska 16",
+      "url": "https://www.asymetria.eu/",
+      "aliases": [
+        "Asymetria"
+      ]
+    },
+    {
+      "id": "studio",
+      "name": "Galeria Studio",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "publiczna",
+      "address": "Pałac Kultury i Nauki, pl. Defilad 1",
+      "url": "https://teatrstudio.pl/galeria/",
+      "aliases": [
+        "Galeria Teatru Studio"
+      ]
+    },
+    {
+      "id": "bwa-warszawa",
+      "name": "BWA Warszawa",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Marszałkowska 34/50",
+      "url": "https://bwawarszawa.pl/",
+      "aliases": [
+        "BWA Warsaw"
+      ]
+    },
+    {
+      "id": "stereo",
+      "name": "Galeria Stereo",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Tamka 37/1",
+      "url": "https://galeriastereo.pl/",
+      "aliases": [
+        "Stereo"
+      ]
+    },
+    {
+      "id": "wschod",
+      "name": "Galeria Wschód",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Walecznych 38/1",
+      "url": "https://galeriawschod.com/",
+      "aliases": [
+        "Wschód",
+        "Wschod"
+      ]
+    },
+    {
+      "id": "gunia-nowik",
+      "name": "Gunia Nowik Gallery",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Bracka 20A",
+      "url": "https://gunianowikgallery.com/",
+      "aliases": [
+        "Gunia Nowik"
+      ]
+    },
+    {
+      "id": "hos",
+      "name": "HOS Gallery",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Dzielna 5",
+      "url": "https://www.hosgallery.pl/",
+      "aliases": [
+        "HOS"
+      ]
+    },
+    {
+      "id": "lokal30",
+      "name": "lokal_30",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "ul. Wilcza 29a/12",
+      "url": "https://lokal30.pl/",
+      "aliases": [
+        "Lokal 30",
+        "lokal 30"
+      ]
+    },
+    {
+      "id": "csw-ujazdowski",
+      "name": "CSW Zamek Ujazdowski",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "publiczna",
+      "address": "ul. Jazdów 2",
+      "url": "https://u-jazdowski.pl/",
+      "aliases": [
+        "U-jazdowski",
+        "Centrum Sztuki Współczesnej Zamek Ujazdowski",
+        "CSW"
+      ]
+    },
+    {
+      "id": "xx1",
+      "name": "Galeria XX1",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "publiczna",
+      "address": "al. Jana Pawła II 36",
+      "url": "https://www.galeriaxx1.pl/",
+      "aliases": [
+        "XX1"
+      ]
+    },
+    {
+      "id": "test",
+      "name": "Galeria Test",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "publiczna",
+      "address": "ul. Marszałkowska 34/50",
+      "url": "https://www.galeriatest.pl/",
+      "aliases": [
+        "Test"
+      ]
+    },
+    {
+      "id": "napiorkowska",
+      "name": "Galeria Sztuki Katarzyny Napiórkowskiej",
+      "city_id": "warszawa",
+      "city": "Warszawa",
+      "type": "komercyjna",
+      "address": "Rynek Starego Miasta 19/21 oraz ul. Świętokrzyska 32",
+      "url": "https://napiorkowska.pl/",
+      "aliases": [
+        "Katarzyny Napiórkowskiej",
+        "GSKN"
+      ]
+    },
+    {
+      "id": "bunkier",
+      "name": "Galeria Sztuki Współczesnej Bunkier Sztuki",
+      "city_id": "krakow",
+      "city": "Kraków",
+      "type": "publiczna",
+      "address": "pl. Szczepański 3a",
+      "url": "https://bunkier.art.pl/",
+      "aliases": [
+        "Bunkier Sztuki",
+        "Bunkier"
+      ]
+    },
+    {
+      "id": "starmach",
+      "name": "Galeria Starmach",
+      "city_id": "krakow",
+      "city": "Kraków",
+      "type": "komercyjna",
+      "address": "ul. Węgierska 5",
+      "url": "https://starmach.eu/",
+      "aliases": [
+        "Starmach"
+      ]
+    },
+    {
+      "id": "zderzak",
+      "name": "Galeria Zderzak",
+      "city_id": "krakow",
+      "city": "Kraków",
+      "type": "komercyjna",
+      "address": "al. J. Słowackiego 58/10",
+      "url": "https://zderzak.pl/",
+      "aliases": [
+        "Zderzak"
+      ]
+    },
+    {
+      "id": "pauza",
+      "name": "Galeria Pauza",
+      "city_id": "krakow",
+      "city": "Kraków",
+      "type": "niezależna",
+      "address": "ul. Stolarska 5/3, Pasaż Bielaka",
+      "url": "",
+      "aliases": [
+        "Pauza"
+      ]
+    },
+    {
+      "id": "pryzmat",
+      "name": "Galeria Pryzmat",
+      "city_id": "krakow",
+      "city": "Kraków",
+      "type": "niezależna",
+      "address": "ul. Łobzowska 3",
+      "url": "https://zpapkrakow.pl/galeria-pryzmat/",
+      "aliases": [
+        "Pryzmat",
+        "Galeria Pryzmat ZPAP"
+      ]
+    },
+    {
+      "id": "bwa-awangarda",
+      "name": "BWA Wrocław – Galeria Awangarda",
+      "city_id": "wroclaw",
+      "city": "Wrocław",
+      "type": "publiczna",
+      "address": "ul. Wita Stwosza 32",
+      "url": "https://bwa.wroc.pl/",
+      "aliases": [
+        "Galeria Awangarda",
+        "BWA Awangarda",
+        "BWA Wrocław"
+      ]
+    },
+    {
+      "id": "bwa-studio",
+      "name": "BWA Wrocław – Studio",
+      "city_id": "wroclaw",
+      "city": "Wrocław",
+      "type": "publiczna",
+      "address": "ul. Ruska 46a/301",
+      "url": "https://bwa.wroc.pl/",
+      "aliases": [
+        "Studio BWA Wrocław",
+        "BWA Studio"
+      ]
+    },
+    {
+      "id": "bwa-sic",
+      "name": "BWA Wrocław – SiC!",
+      "city_id": "wroclaw",
+      "city": "Wrocław",
+      "type": "publiczna",
+      "address": "pl. Kościuszki 9/10",
+      "url": "https://bwa.wroc.pl/",
+      "aliases": [
+        "SiC!",
+        "Galeria SiC",
+        "SiC! BWA"
+      ]
+    },
+    {
+      "id": "bwa-zyjnia",
+      "name": "BWA Wrocław – Żyjnia (Dizajn)",
+      "city_id": "wroclaw",
+      "city": "Wrocław",
+      "type": "publiczna",
+      "address": "ul. Świdnicka 2–4",
+      "url": "https://bwa.wroc.pl/",
+      "aliases": [
+        "Żyjnia",
+        "Zyjnia",
+        "Galeria Dizajn",
+        "BWA Dizajn",
+        "BWA Design"
+      ]
+    },
+    {
+      "id": "entropia",
+      "name": "Galeria Entropia",
+      "city_id": "wroclaw",
+      "city": "Wrocław",
+      "type": "niezależna",
+      "address": "ul. Rzeźnicza 4",
+      "url": "https://entropia.art.pl/",
+      "aliases": [
+        "Entropia"
+      ]
+    },
+    {
+      "id": "galeria-miejska-wroclaw",
+      "name": "Galeria Miejska we Wrocławiu",
+      "city_id": "wroclaw",
+      "city": "Wrocław",
+      "type": "publiczna",
+      "address": "ul. Kiełbaśnicza 28",
+      "url": "https://galeriamiejska.pl/",
+      "aliases": [
+        "Galeria Miejska"
+      ]
+    },
+    {
+      "id": "mgs-ops",
+      "name": "Miejska Galeria Sztuki w Łodzi – Ośrodek Propagandy Sztuki",
+      "city_id": "lodz",
+      "city": "Łódź",
+      "type": "publiczna",
+      "address": "ul. H. Sienkiewicza 44",
+      "url": "https://www.mgslodz.pl/",
+      "aliases": [
+        "Ośrodek Propagandy Sztuki",
+        "Miejska Galeria Sztuki w Łodzi",
+        "MGS Łódź",
+        "MGS"
+      ]
+    },
+    {
+      "id": "mgs-willa",
+      "name": "Miejska Galeria Sztuki w Łodzi – Galeria Willa",
+      "city_id": "lodz",
+      "city": "Łódź",
+      "type": "publiczna",
+      "address": "ul. Wólczańska 31",
+      "url": "https://www.mgslodz.pl/",
+      "aliases": [
+        "Galeria Willa",
+        "Galeria Chimera"
+      ]
+    },
+    {
+      "id": "mgs-remedium",
+      "name": "Miejska Galeria Sztuki w Łodzi – Galeria Re:Medium",
+      "city_id": "lodz",
+      "city": "Łódź",
+      "type": "publiczna",
+      "address": "ul. Piotrkowska 113",
+      "url": "https://www.mgslodz.pl/",
+      "aliases": [
+        "Galeria Re:Medium",
+        "Re:Medium",
+        "ReMedium"
+      ]
+    },
+    {
+      "id": "wschodnia",
+      "name": "Galeria Wschodnia",
+      "city_id": "lodz",
+      "city": "Łódź",
+      "type": "niezależna",
+      "address": "ul. Wschodnia 29 lok. 3",
+      "url": "https://wschodnia.art/",
+      "aliases": [
+        "Wschodnia"
+      ]
+    },
+    {
+      "id": "arsenal",
+      "name": "Galeria Miejska Arsenał",
+      "city_id": "poznan",
+      "city": "Poznań",
+      "type": "publiczna",
+      "address": "Stary Rynek 6",
+      "url": "https://arsenal.art.pl/",
+      "aliases": [
+        "Arsenał",
+        "Galeria Arsenał w Poznaniu",
+        "Galeria Miejska Arsenał w Poznaniu"
+      ]
+    },
+    {
+      "id": "piekary",
+      "name": "Galeria Piekary",
+      "city_id": "poznan",
+      "city": "Poznań",
+      "type": "komercyjna",
+      "address": "ul. Św. Marcin 80/82",
+      "url": "https://galeria-piekary.com.pl/",
+      "aliases": [
+        "Piekary"
+      ]
+    },
+    {
+      "id": "pgs",
+      "name": "Państwowa Galeria Sztuki w Sopocie",
+      "city_id": "trojmiasto",
+      "city": "Sopot",
+      "type": "publiczna",
+      "address": "pl. Zdrojowy 2",
+      "url": "https://pgs.pl/",
+      "aliases": [
+        "PGS",
+        "PGS Sopot",
+        "Galeria Sztuki w Sopocie"
+      ]
+    },
+    {
+      "id": "przyplyw",
+      "name": "Galeria Przypływ",
+      "city_id": "trojmiasto",
+      "city": "Gdynia",
+      "type": "niezależna",
+      "address": "ul. 3 Maja 27–31/30",
+      "url": "https://przyplyw.com/",
+      "aliases": [
+        "Przypływ",
+        "Przyplyw"
+      ]
+    },
+    {
+      "id": "bwa-katowice",
+      "name": "Galeria Sztuki Współczesnej BWA Katowice",
+      "city_id": "katowice",
+      "city": "Katowice",
+      "type": "publiczna",
+      "address": "al. Wojciecha Korfantego 6",
+      "url": "https://bwa.katowice.pl/",
+      "aliases": [
+        "BWA Katowice",
+        "BWA"
+      ]
+    },
+    {
+      "id": "rondo-sztuki",
+      "name": "Rondo Sztuki",
+      "city_id": "katowice",
+      "city": "Katowice",
+      "type": "publiczna",
+      "address": "Rondo im. Gen. Jerzego Ziętka 1",
+      "url": "https://rondosztuki.com/",
+      "aliases": [
+        "Galeria ASP Rondo Sztuki",
+        "Galeria Rondo Sztuki"
+      ]
+    },
+    {
+      "id": "szyb-wilson",
+      "name": "Galeria Szyb Wilson",
+      "city_id": "katowice",
+      "city": "Katowice",
+      "type": "niezależna",
+      "address": "ul. Oswobodzenia 1",
+      "url": "https://www.szybwilson.org/",
+      "aliases": [
+        "Szyb Wilson"
+      ]
+    },
+    {
+      "id": "engram",
+      "name": "Galeria Engram",
+      "city_id": "katowice",
+      "city": "Katowice",
+      "type": "publiczna",
+      "address": "pl. Sejmu Śląskiego 2",
+      "url": "https://www.miasto-ogrodow.eu/strona/g_engram",
+      "aliases": [
+        "Engram",
+        "Katowice Miasto Ogrodów"
+      ]
+    },
+    {
+      "id": "trafo",
+      "name": "TRAFO Trafostacja Sztuki",
+      "city_id": "szczecin",
+      "city": "Szczecin",
+      "type": "publiczna",
+      "address": "ul. Świętego Ducha 4",
+      "url": "https://trafo.art/",
+      "aliases": [
+        "TRAFO",
+        "Trafostacja",
+        "Trafostacja Sztuki"
+      ]
+    },
+    {
+      "id": "13muz",
+      "name": "Miejska Galeria Sztuki 13 Muz",
+      "city_id": "szczecin",
+      "city": "Szczecin",
+      "type": "publiczna",
+      "address": "pl. Żołnierza Polskiego 2",
+      "url": "https://13muz.eu/",
+      "aliases": [
+        "13 Muz",
+        "Dom Kultury 13 Muz",
+        "Galeria Miejska 13 Muz",
+        "Galeria Enter"
+      ]
+    },
+    {
+      "id": "gcsw",
+      "name": "Gdańskie Centrum Sztuki Współczesnej",
+      "city_id": "trojmiasto",
+      "city": "Gdańsk",
+      "type": "publiczna",
+      "address": "ul. Jaskółcza 1; ul. Strajku Dokerów 5; ul. Powroźnicza 13/15; ul. Szeroka 37; ul. Piwna 27/29",
+      "url": "https://gcsw.pl/",
+      "aliases": [
+        "GCSW",
+        "Gdańska Galeria Miejska",
+        "GGM",
+        "GGM1",
+        "GGM2",
+        "Gdańska Galeria Güntera Grassa",
+        "GGGG",
+        "CSW Łaźnia",
+        "Łaźnia",
+        "Laznia",
+        "Centrum Sztuki Współczesnej Łaźnia",
+        "Łaźnia 1",
+        "Łaźnia 2"
+      ]
+    },
+    {
+      "id": "centrum-nck",
+      "name": "Galeria CENTRUM – Nowohuckie Centrum Kultury",
+      "city_id": "krakow",
+      "city": "Kraków",
+      "type": "publiczna",
+      "address": "al. Jana Pawła II 232",
+      "url": "https://nck.krakow.pl/galeriacentrum/",
+      "aliases": [
+        "Galeria CENTRUM",
+        "Szara Galeria CENTRUM",
+        "Biała Galeria CENTRUM",
+        "Foto-Galeria, NCK",
+        "Nowohuckie Centrum Kultury"
+      ]
+    },
+    {
+      "id": "kronika",
+      "name": "Centrum Sztuki Współczesnej Kronika",
+      "city_id": "katowice",
+      "city": "Bytom",
+      "type": "publiczna",
+      "address": "Rynek 26",
+      "url": "https://kronika.org.pl/",
+      "aliases": [
+        "Kronika",
+        "CSW Kronika",
+        "Kronika Centrum Sztuki Współczesnej"
+      ]
+    },
+    {
+      "id": "mgs-balucka",
+      "name": "Miejska Galeria Sztuki w Łodzi – Galeria Bałucka",
+      "city_id": "lodz",
+      "city": "Łódź",
+      "type": "publiczna",
+      "address": "Stary Rynek 2",
+      "url": "https://www.mgslodz.pl/",
+      "aliases": [
+        "Galeria Bałucka",
+        "Miejska Galeria Sztuki - Galeria Bałucka"
+      ]
+    }
+  ]
+}
