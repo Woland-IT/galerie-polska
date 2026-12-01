@@ -387,7 +387,14 @@ def match_gallery(venue: str, city_id: str | None = None) -> dict[str, Any] | No
             score = 0
             if key == nk or compact_v == nc:
                 score = 100
-            elif nk in key or key in nk or (len(nc) >= 6 and (nc in compact_v or compact_v in nc)):
+            elif nk in key or key in nk:
+                # krótkie, ogólne aliasy (np. „Galeria NCK”) nie mogą
+                # przejmować innych galerii NCK
+                tokens = nk.split()
+                if len(tokens) < 3 and nk != key and not (len(nk) >= 12 and nk in key):
+                    continue
+                score = 80 + min(len(nk), 20)
+            elif len(nc) >= 10 and (nc in compact_v or compact_v in nc):
                 score = 80 + min(len(nk), 20)
             if score and (best is None or score > best[0]):
                 best = (score, g)
@@ -429,9 +436,10 @@ def is_gallery_venue(venue: str, city_id: str | None = None) -> bool:
 
 
 def normalize_venue(venue: str, city_id: str | None = None) -> str:
-    g = match_gallery(venue, city_id) or match_gallery(venue, None)
+    # tylko galeria z tego samego miasta — inaczej „Galeria Studio BWA”
+    # we Wrocławiu wpadałaby do warszawskiej Galerii Studio
+    g = match_gallery(venue, city_id) if city_id else match_gallery(venue, None)
     if g:
-        # zachowaj ewentualny dopisek sali, jeśli jest dłuższy i zawiera oficjalną nazwę
         official = g["name"]
         if fold(official) in fold(venue) and len(venue) > len(official) + 6:
             return venue
