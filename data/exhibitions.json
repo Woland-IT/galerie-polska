@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:45:51+01:00",
+  "updated_at": "2026-12-01T16:54:52+01:00",
   "date_from": "2026-12-01",
   "date_to": "2027-12-01",
   "cities": [
@@ -267,7 +267,7 @@
     },
     {
       "title": "Gu-Tang Clan. X",
-      "venue": "Miejska Galeria Sztuki - Galeria Bałucka",
+      "venue": "Miejska Galeria Sztuki w Łodzi – Galeria Bałucka",
       "city": "Łódź",
       "city_id": "lodz",
       "date_start": "2026-10-15",
@@ -531,7 +531,7 @@
     },
     {
       "title": "Traktor czy reaktor. Energia, praca i utopia po postępie",
-      "venue": "BWA Wrocław – Studio",
+      "venue": "BWA Wrocław",
       "city": "Wrocław",
       "city_id": "wroclaw",
       "date_start": "2026-10-30",
@@ -540,6 +540,18 @@
       "free": null,
       "url": "https://bwa.wroc.pl/wydarzenie/traktor-czy-reaktor/",
       "source": "BWA Wrocław"
+    },
+    {
+      "title": "Traktor czy reaktor. Energia, praca i utopia po postępie",
+      "venue": "Galeria Studio",
+      "city": "Wrocław",
+      "city_id": "wroclaw",
+      "date_start": "2026-10-30",
+      "date_end": "2027-01-11",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/traktor-czy-reaktor-energia-praca-i-utopia-po-postepie",
+      "source": "artinfo.pl"
     },
     {
       "title": "Skowyt 1956-2026",
@@ -639,7 +651,7 @@
     },
     {
       "title": "Joanna Mrówka. Na szczęście",
-      "venue": "Foto-Galeria, NCK, Kraków",
+      "venue": "Galeria CENTRUM – Nowohuckie Centrum Kultury",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-11-05",
@@ -723,7 +735,7 @@
     },
     {
       "title": "Jadwiga Maj. Noc i dzień",
-      "venue": "Szara Galeria CENTRUM, NCK",
+      "venue": "Galeria CENTRUM – Nowohuckie Centrum Kultury",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-11-07",
@@ -1371,7 +1383,7 @@
     },
     {
       "title": "Jacek Sroka. Ćwiczenia autobiograficzne 1982-2026",
-      "venue": "Biała Galeria CENTRUM, NCK",
+      "venue": "Galeria CENTRUM – Nowohuckie Centrum Kultury",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-12-12",
@@ -1479,7 +1491,7 @@
     },
     {
       "title": "Frauengold",
-      "venue": "Kronika Centrum Sztuki Współczesnej",
+      "venue": "Centrum Sztuki Współczesnej Kronika",
       "city": "Bytom",
       "city_id": "katowice",
       "date_start": "2027-03-20",
