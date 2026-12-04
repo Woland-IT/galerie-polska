@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T16:54:52+01:00",
-  "date_from": "2026-12-01",
-  "date_to": "2027-12-01",
+  "updated_at": "2026-12-04T07:17:27+01:00",
+  "date_from": "2026-12-04",
+  "date_to": "2027-12-04",
   "cities": [
     {
       "id": "warszawa",
@@ -230,18 +230,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Basia Bańda. Półsen",
-      "venue": "TRAFO Trafostacja Sztuki",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-10-09",
-      "date_end": "2027-01-10",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/basia-banda-polsen",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "Aneta Grzeszykowska. Prawie wszystko",
       "venue": "CSW Zamek Ujazdowski",
       "city": "Warszawa",
@@ -255,7 +243,7 @@
     },
     {
       "title": "Pałac Kryształowy",
-      "venue": "BWA Wrocław – Galeria Awangarda",
+      "venue": "BWA Wrocław Główny (ul. Piłsudskiego 105) i SIC! BWA Wrocław (pl. Kościuszki 9–10)",
       "city": "Wrocław",
       "city_id": "wroclaw",
       "date_start": "2026-10-09",
@@ -363,7 +351,7 @@
     },
     {
       "title": "Utracone / Odzyskane. Oblicza kobiet",
-      "venue": "Kordegarda. Galeria NCK",
+      "venue": "Galeria Kordegarda - NCK",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-10-21",
@@ -387,7 +375,7 @@
     },
     {
       "title": "Relacje 5: Praktyki postrelacyjne?",
-      "venue": "Galeria XX1",
+      "venue": "Galeria XX1 - MIK",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-10-22",
@@ -578,18 +566,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "02.12.2026 Portret Artysty – Andrzej Leśnik",
-      "venue": "Galeria Test",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-04",
-      "date_end": "2026-12-02",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://www.galeriatest.pl/wystawy/portret-artysty-andrzej-lesnik/",
-      "source": "Galeria Test"
-    },
-    {
       "title": "Ireneusz Kojło, Jolanta Wołocznik, Ciało pamięta drogę do natury",
       "venue": "Galeria Test",
       "city": "Warszawa",
@@ -614,19 +590,7 @@
       "source": "bywa.my"
     },
     {
-      "title": "Era cieni",
-      "venue": "Van Rij Gallery",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-05",
-      "date_end": "2026-12-03",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/era-cieni",
-      "source": "artinfo.pl"
-    },
-    {
-      "title": "Krystyna Kofta. Obrazy i rysunki z lat 1970-2026",
+      "title": "Krystyna Kofta. Obrazy i rysunki z lat 1970–2026",
       "venue": "Galeria Sztuki Katarzyny Napiórkowskiej",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -634,8 +598,8 @@
       "date_end": "2026-12-04",
       "type": "czasowa",
       "free": true,
-      "url": "https://artinfo.pl/wydarzenia/krystyna-kofta-obrazy-i-rysunki-z-lat-1970-2026",
-      "source": "artinfo.pl"
+      "url": "https://napiorkowska.pl/krystyna-kofta-malarstwo-i-rysunek/",
+      "source": "bywa.my"
     },
     {
       "title": "Joanna Mrówka. Na szczęście",
@@ -711,7 +675,7 @@
     },
     {
       "title": "Kocham Cię Życie – wystawa Agnieszki Chojnackiej",
-      "venue": "BWA Wrocław – Galeria Awangarda",
+      "venue": "BWA Wrocław Główny, galeria G3, ul. Piłsudskiego 105",
       "city": "Wrocław",
       "city_id": "wroclaw",
       "date_start": "2026-11-06",
@@ -720,18 +684,6 @@
       "free": null,
       "url": "https://bwa.wroc.pl/wydarzenie/kocham-cie-zycie/",
       "source": "BWA Wrocław"
-    },
-    {
-      "title": "Jadwiga Maj. Noc i dzień",
-      "venue": "Galeria CENTRUM – Nowohuckie Centrum Kultury",
-      "city": "Kraków",
-      "city_id": "krakow",
-      "date_start": "2026-11-07",
-      "date_end": "2026-12-03",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/jadwiga-maj-noc-i-dzien",
-      "source": "artinfo.pl"
     },
     {
       "title": "Aleksandra Kubiak. Działania na domach",
@@ -1106,7 +1058,7 @@
       "source": "bywa.my"
     },
     {
-      "title": "Piotr Stachura. Not So Far from Yokohama",
+      "title": "Piotr Stechura. Not So Far from Yokohama",
       "venue": "CSW Zamek Ujazdowski",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -1154,6 +1106,18 @@
       "source": "kultour.pl"
     },
     {
+      "title": "09.12.2026 Portret Artysty – Joanna Lohn-Zając",
+      "venue": "Galeria Test",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-02",
+      "date_end": "2026-12-09",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://www.galeriatest.pl/wystawy/portret-artysty-joanna-lohn-zajac/",
+      "source": "Galeria Test"
+    },
+    {
       "title": "Stanisław Fijałkowski. Inkluzywność. Harmonia.",
       "venue": "Galeria Koncept PKO Banku Polskiego",
       "city": "Łódź",
@@ -1166,18 +1130,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Galeria Enter – Ewa Lidia / Maria Kulbacka",
-      "venue": "Miejska Galeria Sztuki 13 Muz",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-03",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://13muz.eu/event/03-12-galeria-enter-ewa-lidia-maria-kulbacka/",
-      "source": "13 Muz"
-    },
-    {
       "title": "Tarcze i cienie",
       "venue": "Galeria Studio",
       "city": "Warszawa",
@@ -1188,6 +1140,30 @@
       "free": false,
       "url": "https://teatrstudio.pl/pl/galeria/wystawy/tarcze-i-cienie/",
       "source": "bywa.my"
+    },
+    {
+      "title": "Helena Stiasny. Strzelaj",
+      "venue": "Galeria Artinfo",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-03",
+      "date_end": "2027-01-08",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/helena-stiasny-strzelaj",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Niepewność",
+      "venue": "Galeria Wozownia 1/5 Uniwersytetu Łódzkiego",
+      "city": "Łódź",
+      "city_id": "lodz",
+      "date_start": "2026-12-03",
+      "date_end": "2027-01-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/niepewnosc",
+      "source": "artinfo.pl"
     },
     {
       "title": "Szymon Kowalczyk. Algidaphotos",
@@ -1262,6 +1238,30 @@
       "source": "bywa.my"
     },
     {
+      "title": "Bolesław Chromry. YouTube Premium",
+      "venue": "Galeria JEDNOSTKA",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-04",
+      "date_end": "2027-02-20",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/boleslaw-chromry-youtube-premium",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Łukasz Dziedzic. Borderline",
+      "venue": "Galeria Sztuki Współczesnej ESTA",
+      "city": "Gliwice",
+      "city_id": "katowice",
+      "date_start": "2026-12-05",
+      "date_end": "2026-12-20",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/lukasz-dziedzic-borderline",
+      "source": "artinfo.pl"
+    },
+    {
       "title": "Maciej Szańkowski. Przestrzenie medytacji",
       "venue": "Galeria Beta 16",
       "city": "Warszawa",
@@ -1274,7 +1274,19 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Igor Kubik – Shape of Time",
+      "title": "Izabella Gustowska. Leokadią",
+      "venue": "Galeria Czas Kobiet",
+      "city": "Poznań",
+      "city_id": "poznan",
+      "date_start": "2026-12-05",
+      "date_end": "2027-01-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/izabella-gustowska-leokadia",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Igor Kubik. Shape of Time",
       "venue": "Galeria Leto",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -1283,11 +1295,11 @@
       "type": "czasowa",
       "free": true,
       "url": "https://leto.pl/pl/wystawy/803-igor-kubik-shape-of-time?offset=1",
-      "source": "bywa.my"
+      "source": "artinfo.pl"
     },
     {
       "title": "Morze pod naszymi stopami. Żyjnia: wystawa sytuacja. Sezon zimowy",
-      "venue": "BWA Wrocław – Galeria Awangarda",
+      "venue": "BWA Wrocław",
       "city": "Wrocław",
       "city_id": "wroclaw",
       "date_start": "2026-12-05",
@@ -1406,6 +1418,18 @@
       "source": "13 Muz"
     },
     {
+      "title": "Janek Simon. Powrót czerwonego robota",
+      "venue": "Galeria Raster",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-13",
+      "date_end": "2027-02-13",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://rastergallery.com/wystawy/janek-simon-powrot-czerwonego-robota/",
+      "source": "artinfo.pl"
+    },
+    {
       "title": "Galeria Foyer – Artem Batov – „Afirmacje na bardzo, bardzo, bardzo dobry humor” – wystawa plakatu i instalacji artystycznej",
       "venue": "Miejska Galeria Sztuki 13 Muz",
       "city": "Szczecin",
@@ -1454,6 +1478,30 @@
       "source": "13 Muz"
     },
     {
+      "title": "Szczecińska Giełda Płytowa – spotkania kolekcjonerów",
+      "venue": "Miejska Galeria Sztuki 13 Muz",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2027-01-24",
+      "date_end": "2027-01-24",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://13muz.eu/event/24-01-szczecinska-gielda-plytowa-spotkania-kolekcjonerow/",
+      "source": "13 Muz"
+    },
+    {
+      "title": "RanyJulek! Gdzie to palto?! czyli wspomnienia RUMianego szatniarza – premiera spektaklu kabaretowego",
+      "venue": "Miejska Galeria Sztuki 13 Muz",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2027-01-25",
+      "date_end": "2027-01-25",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://13muz.eu/event/25-01-ranyjulek-gdzie-to-palto-czyli-wspomnienia-rumianego-szatniarza-premiera-spektaklu-kabaretowego/",
+      "source": "13 Muz"
+    },
+    {
       "title": "Joanna Karpowicz, Katarzyna Karpowicz. Baśń o dwóch siostrach",
       "venue": "Galeria Sztuki Współczesnej Bunkier Sztuki",
       "city": "Kraków",
@@ -1475,6 +1523,18 @@
       "type": "czasowa",
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/michal-zawada-to-co-ocala",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Zobaczyć muzykę, usłyszeć obraz",
+      "venue": "Galeria Sztuki Współczesnej Bunkier Sztuki",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2027-01-27",
+      "date_end": "2027-04-04",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/zobaczyc-muzyke-uslyszec-obraz",
       "source": "artinfo.pl"
     },
     {
