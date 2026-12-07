@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T07:17:27+01:00",
-  "date_from": "2026-12-04",
-  "date_to": "2027-12-04",
+  "updated_at": "2026-12-07T07:23:21+01:00",
+  "date_from": "2026-12-07",
+  "date_to": "2027-12-07",
   "cities": [
     {
       "id": "warszawa",
@@ -206,18 +206,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Żyjnia: wystawa-sytuacja. Sezon jesienny / Otulina",
-      "venue": "BWA Wrocław",
-      "city": "Wrocław",
-      "city_id": "wroclaw",
-      "date_start": "2026-09-26",
-      "date_end": "2026-12-04",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://bwa.wroc.pl/wydarzenie/zyjnia-wystawa-sytuacja-sezon-jesienny-otulina/",
-      "source": "BWA Wrocław"
-    },
-    {
       "title": "Norbert Delman Tymczasowa pława",
       "venue": "Państwowa Galeria Sztuki w Sopocie",
       "city": "Sopot",
@@ -227,6 +215,18 @@
       "type": "czasowa",
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/norbert-delman-tymczasowa-plawa",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Basia Bańda. Półsen",
+      "venue": "TRAFO Trafostacja Sztuki",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-10-09",
+      "date_end": "2027-01-10",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/basia-banda-polsen",
       "source": "artinfo.pl"
     },
     {
@@ -350,18 +350,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Utracone / Odzyskane. Oblicza kobiet",
-      "venue": "Galeria Kordegarda - NCK",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-21",
-      "date_end": "2026-12-06",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/utracone-odzyskane-oblicza-kobiet",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "The First Room",
       "venue": "MAD Art Gallery",
       "city": "Poznań",
@@ -407,18 +395,6 @@
       "type": "czasowa",
       "free": true,
       "url": "https://artinfo.pl/wydarzenia/stanislaw-baj-szczelina-dla-m",
-      "source": "artinfo.pl"
-    },
-    {
-      "title": "Julia Szymczykowska. Dziś są moje urodziny",
-      "venue": "Galeria Nocny Art Patrol",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-23",
-      "date_end": "2026-12-05",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/julia-szymczykowska-dzis-sa-moje-urodziny",
       "source": "artinfo.pl"
     },
     {
@@ -587,18 +563,6 @@
       "type": "czasowa",
       "free": false,
       "url": "https://u-jazdowski.pl/program/koncerty/krajobraz-z-choroba-",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Krystyna Kofta. Obrazy i rysunki z lat 1970–2026",
-      "venue": "Galeria Sztuki Katarzyny Napiórkowskiej",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-05",
-      "date_end": "2026-12-04",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://napiorkowska.pl/krystyna-kofta-malarstwo-i-rysunek/",
       "source": "bywa.my"
     },
     {
@@ -962,18 +926,6 @@
       "source": "BWA Katowice"
     },
     {
-      "title": "Zbigniew Warpechowski. Nagrobek",
-      "venue": "Galeria Monopol",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-21",
-      "date_end": "2026-12-05",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://galeriamonopol.pl/pl/zbigniew-warpechowski-nagrobek/",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "Kacper Zaorski-Sikora. O ziemi i czasie",
       "venue": "ART HUB Galeria",
       "city": "Łódź",
@@ -1154,6 +1106,18 @@
       "source": "artinfo.pl"
     },
     {
+      "title": "Haiti - królestwo malarstwa naiwnego",
+      "venue": "Galeria Stalowa",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-03",
+      "date_end": "2027-01-09",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://galeriastalowa.pl/pl/308__haiti-krolestwo-malarstwa-naiwnego",
+      "source": "bywa.my"
+    },
+    {
       "title": "Niepewność",
       "venue": "Galeria Wozownia 1/5 Uniwersytetu Łódzkiego",
       "city": "Łódź",
@@ -1308,18 +1272,6 @@
       "free": null,
       "url": "https://bwa.wroc.pl/wydarzenie/morze-pod-naszymi-stopami-zyjnia-wystawa-sytuacja-sezon-zimowy/",
       "source": "BWA Wrocław"
-    },
-    {
-      "title": "Galeria TWORZĘ SIĘ! – „Dom, który rośnie” / Oprowadzanie w ramach obchodów jubileuszu 80-lecia „13 Muz”",
-      "venue": "Miejska Galeria Sztuki 13 Muz",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-06",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://13muz.eu/event/06-12-galeria-tworze-sie-dom-ktory-rosnie/",
-      "source": "13 Muz"
     },
     {
       "title": "Michał Czuba. Tam gdzie człowiek nie sięgnie",
@@ -1536,6 +1488,18 @@
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/zobaczyc-muzyke-uslyszec-obraz",
       "source": "artinfo.pl"
+    },
+    {
+      "title": "Zuza Golińska, Paweł Olszewski, Iwo Panasiewicz, Piotr Skiba, Jan Eustachy Wolski: Nie zbaczaj z drogi",
+      "venue": "Piktogram",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-02-06",
+      "date_end": "2027-03-20",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://piktogram.org/pl/wystawy/12180-zuza-golinska-pawel-olszewski-iwo-panasiewicz-piotr-skiba-jan-eustachy-wolski-nie-zbaczaj-z-drogi",
+      "source": "bywa.my"
     },
     {
       "title": "Frauengold",
