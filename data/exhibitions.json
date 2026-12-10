@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T07:23:21+01:00",
-  "date_from": "2026-12-07",
-  "date_to": "2027-12-07",
+  "updated_at": "2026-12-10T07:20:20+01:00",
+  "date_from": "2026-12-10",
+  "date_to": "2027-12-10",
   "cities": [
     {
       "id": "warszawa",
@@ -187,10 +187,10 @@
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-09-24",
-      "date_end": "2027-04-11",
+      "date_end": "2027-01-01",
       "type": "czasowa",
       "free": false,
-      "url": "https://zacheta.art.pl/pl/wystawy/w-ramach-wystawy-encounterology-design-for-magical-worlds",
+      "url": "https://zacheta.art.pl/pl/wystawy/zamekkrolewskilary-i-penaty-owawel-budowaniu-poczucia-bezpieczen",
       "source": "bywa.my"
     },
     {
@@ -215,18 +215,6 @@
       "type": "czasowa",
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/norbert-delman-tymczasowa-plawa",
-      "source": "artinfo.pl"
-    },
-    {
-      "title": "Basia Bańda. Półsen",
-      "venue": "TRAFO Trafostacja Sztuki",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-10-09",
-      "date_end": "2027-01-10",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/basia-banda-polsen",
       "source": "artinfo.pl"
     },
     {
@@ -458,16 +446,16 @@
       "source": "Zachęta"
     },
     {
-      "title": "Anna Orbaczewska, Luīze Rukšāne. Czasorozmycie – rozważania nad obrazem niegdyś zapis",
-      "venue": "Zachęta – Narodowa Galeria Sztuki",
-      "city": "Warszawa",
-      "city_id": "warszawa",
+      "title": "Spirits (Agata Kus)",
+      "venue": "Galeria Sztuki Współczesnej Bunkier Sztuki",
+      "city": "Kraków",
+      "city_id": "krakow",
       "date_start": "2026-10-24",
-      "date_end": "2027-01-10",
+      "date_end": "2027-02-28",
       "type": "czasowa",
       "free": null,
-      "url": "https://artinfo.pl/wydarzenia/anna-orbaczewska-luize-ruksane-czasorozmycie-rozwazania-nad-obrazem-niegdys-zapis",
-      "source": "artinfo.pl"
+      "url": "https://krakow.pl/aktualnosci/342334,33,komunikat,_spirits__agaty_kus__nowa_przestrzen_wystawiennicza_bunkra_sztuki.html",
+      "source": "kultour.pl"
     },
     {
       "title": "Jacek Maria Stokłosa. Mój Tadeusz Kantor",
@@ -504,6 +492,18 @@
       "free": null,
       "url": "https://bwa.wroc.pl/wydarzenie/traktor-czy-reaktor/",
       "source": "BWA Wrocław"
+    },
+    {
+      "title": "Traktor czy reaktor. Energia, praca i utopia po postępie",
+      "venue": "BWA Wrocław – Galeria Awangarda",
+      "city": "Wrocław",
+      "city_id": "wroclaw",
+      "date_start": "2026-10-30",
+      "date_end": "2027-01-10",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://culture.pl/pl/artykul/10-wystaw-ktore-warto-zobaczyc-przed-koncem-2026-roku",
+      "source": "kultour.pl"
     },
     {
       "title": "Skowyt 1956-2026",
@@ -672,18 +672,6 @@
       "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/oratorium-na-konstytucje-ziemi",
       "source": "CSW Zamek Ujazdowski"
-    },
-    {
-      "title": "Jan Tarasin. W 100-lecie urodzin",
-      "venue": "Galeria Grafiki i Plakatu",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-14",
-      "date_end": "2026-12-09",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/jan-tarasin-w-100-lecie-urodzin",
-      "source": "artinfo.pl"
     },
     {
       "title": "Interior 03. Autumn edition - Group Show",
@@ -926,18 +914,6 @@
       "source": "BWA Katowice"
     },
     {
-      "title": "Kacper Zaorski-Sikora. O ziemi i czasie",
-      "venue": "ART HUB Galeria",
-      "city": "Łódź",
-      "city_id": "lodz",
-      "date_start": "2026-11-21",
-      "date_end": "2026-12-10",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/kacper-zaorski-sikora-o-ziemi-i-czasie",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "Landschaft, landschaft. Awangarda wobec pejzażu",
       "venue": "Galeria Rewizje",
       "city": "Warszawa",
@@ -960,6 +936,18 @@
       "free": true,
       "url": "https://www.hosgallery.pl/wstyd",
       "source": "artinfo.pl"
+    },
+    {
+      "title": "Not So Far from Yokohama",
+      "venue": "CSW Zamek Ujazdowski",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-11-26",
+      "date_end": "2027-01-10",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://u-jazdowski.pl/program/project-room/otwarty-nabor-dla-artystek-i-artystow/not-so-far-from-yokohama-",
+      "source": "bywa.my"
     },
     {
       "title": "Katarzyna Szarek. Aorta",
@@ -1010,18 +998,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "Piotr Stechura. Not So Far from Yokohama",
-      "venue": "CSW Zamek Ujazdowski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-27",
-      "date_end": "2027-01-10",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://u-jazdowski.pl/program/project-room/otwarty-nabor-dla-artystek-i-artystow/not-so-far-from-yokohama-",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "Roman Artymowski",
       "venue": "Galeria Aspekty",
       "city": "Warszawa",
@@ -1056,30 +1032,6 @@
       "free": null,
       "url": "https://www.gdansk.pl/wiadomosci/Sztuka-wpisana-w-architekture-powojennego-Gdanska-GCSW-przypomina-tworczosc-Andrzeja-Trzaski,a,322874",
       "source": "kultour.pl"
-    },
-    {
-      "title": "09.12.2026 Portret Artysty – Joanna Lohn-Zając",
-      "venue": "Galeria Test",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-02",
-      "date_end": "2026-12-09",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://www.galeriatest.pl/wystawy/portret-artysty-joanna-lohn-zajac/",
-      "source": "Galeria Test"
-    },
-    {
-      "title": "Stanisław Fijałkowski. Inkluzywność. Harmonia.",
-      "venue": "Galeria Koncept PKO Banku Polskiego",
-      "city": "Łódź",
-      "city_id": "lodz",
-      "date_start": "2026-12-03",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/stanislaw-fijalkowski-inkluzywnosc-harmonia",
-      "source": "artinfo.pl"
     },
     {
       "title": "Tarcze i cienie",
@@ -1215,9 +1167,9 @@
     },
     {
       "title": "Łukasz Dziedzic. Borderline",
-      "venue": "Galeria Sztuki Współczesnej ESTA",
-      "city": "Gliwice",
-      "city_id": "katowice",
+      "venue": "Galeria Esta, Al. Jerozolimskie 51/2, Warszawa",
+      "city": "Warszawa",
+      "city_id": "warszawa",
       "date_start": "2026-12-05",
       "date_end": "2026-12-20",
       "type": "czasowa",
@@ -1286,6 +1238,30 @@
       "source": "artinfo.pl"
     },
     {
+      "title": "Trzy poziomy wrażliwości. Magdalena Kępka, Barbara Kieca i Anita Zofia Siuda",
+      "venue": "Galeria (-1), Centrum Olimpijskie - PKOI",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-10",
+      "date_end": "2026-12-23",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/trzy-poziomy-wrazliwosci-magdalena-kepka-barbara-kieca-i-anita-zofia-siuda",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Artur Cieślar / Zbigniew Bury",
+      "venue": "Galeria Sztuki Katarzyny Napiórkowskiej",
+      "city": "Poznań",
+      "city_id": "poznan",
+      "date_start": "2026-12-10",
+      "date_end": "2027-01-05",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/artur-cieslar-zbigniew-bury",
+      "source": "artinfo.pl"
+    },
+    {
       "title": "Dyscyplina i światło. Wystawa malarstwa",
       "venue": "Skowronscy Art Gallery",
       "city": "Warszawa",
@@ -1334,6 +1310,42 @@
       "source": "13 Muz"
     },
     {
+      "title": "VISCOSITY. Anita Osuch, Dagmara Bugaj",
+      "venue": "Galeria WY",
+      "city": "Łódź",
+      "city_id": "lodz",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-27",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/viscosity-anita-osuch-dagmara-bugaj",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Justyna Łuczaj Salej. PRESENCE ABSENCE",
+      "venue": "ART HUB Galeria",
+      "city": "Łódź",
+      "city_id": "lodz",
+      "date_start": "2026-12-12",
+      "date_end": "2027-01-07",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/justyna-luczaj-salej-presence-absence",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Józef Wilkoń. Przypomnienie. 70 lat twórczości. Wszystkiego po trochu",
+      "venue": "Galeria Grafiki i Plakatu",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-12",
+      "date_end": "2027-01-18",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/jozef-wilkon-przypomnienie-70-lat-tworczosci-wszystkiego-po-trochu",
+      "source": "artinfo.pl"
+    },
+    {
       "title": "Jacek Sroka. Ćwiczenia autobiograficzne 1982-2026",
       "venue": "Galeria CENTRUM – Nowohuckie Centrum Kultury",
       "city": "Kraków",
@@ -1343,6 +1355,30 @@
       "type": "czasowa",
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/jacek-sroka-cwiczenia-autobiograficzne-1982-2026",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Olga Nowotnik. W każdym, kogo spotkam, szukam siebie",
+      "venue": "Galeria Olympia",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2026-12-12",
+      "date_end": "2027-01-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/olga-nowotnik-w-kazdym-kogo-spotkam-szukam-siebie",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Martyna Kielesińska, Cyryl Polaczek. Raz, dwa, trzy, pięć, cztery",
+      "venue": "Galeria Monopol",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-12",
+      "date_end": "2027-02-06",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://galeriamonopol.pl/pl/raz-dwa-trzy-piec-cztery/",
       "source": "artinfo.pl"
     },
     {
