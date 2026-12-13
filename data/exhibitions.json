@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T07:20:20+01:00",
-  "date_from": "2026-12-10",
-  "date_to": "2027-12-10",
+  "updated_at": "2026-12-13T07:19:00+01:00",
+  "date_from": "2026-12-13",
+  "date_to": "2027-12-13",
   "cities": [
     {
       "id": "warszawa",
@@ -108,18 +108,6 @@
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/sanktuarium-baranka/",
       "source": "BWA Katowice"
-    },
-    {
-      "title": "Modele wspólnoty. Wystawa do zabawy",
-      "venue": "Gdańskie Centrum Sztuki Współczesnej",
-      "city": "Gdańsk",
-      "city_id": "trojmiasto",
-      "date_start": "2026-07-25",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/modele-wspolnoty-wystawa-do-zabawy",
-      "source": "artinfo.pl"
     },
     {
       "title": "LIOS labs „Laboratorium Pustynnej Wyobraźni”",
@@ -242,18 +230,6 @@
       "source": "BWA Wrocław"
     },
     {
-      "title": "Gu-Tang Clan. X",
-      "venue": "Miejska Galeria Sztuki w Łodzi – Galeria Bałucka",
-      "city": "Łódź",
-      "city_id": "lodz",
-      "date_start": "2026-10-15",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/gu-tang-clan-x-7abc80c7-151b-4045-8e7f-91f10d2995a8",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "29.07.2026 28.08.2026 To, co pozostaje… Andrzej Banachowicz",
       "venue": "Galeria Test",
       "city": "Warszawa",
@@ -264,18 +240,6 @@
       "free": null,
       "url": "https://www.galeriatest.pl/wystawy/to-co-pozostaje-andrzej-banachowicz/",
       "source": "Galeria Test"
-    },
-    {
-      "title": "Obliczając i skurcze, i różne rzeczy… (Irena Lipska-Zworska, Agata Zworska-Story, Karina Marusińska)",
-      "venue": "Galeria Mieszkanie Geppertów, ul. Ofiar Oświęcimskich 1/2",
-      "city": "Wrocław",
-      "city_id": "wroclaw",
-      "date_start": "2026-10-16",
-      "date_end": "2026-12-11",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://arttransparent.org/15-abstrakcji-2026/",
-      "source": "kultour.pl"
     },
     {
       "title": "Simone Rueß „Pamięć przestrzeni – BWA Katowice” – podsumowanie rezydencji",
@@ -350,18 +314,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Relacje 5: Praktyki postrelacyjne?",
-      "venue": "Galeria XX1 - MIK",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-22",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://www.galeriaxx1.pl/relacje-5-praktyki-postrelacyjne/",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "Ujemna wystawa",
       "venue": "Państwowa Galeria Sztuki w Sopocie",
       "city": "Sopot",
@@ -396,6 +348,18 @@
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/z-miloscia-silybum-marianum-wroclaw",
       "source": "artinfo.pl"
+    },
+    {
+      "title": "Relacje 5: Praktyki postrelacyjne?",
+      "venue": "Galeria XX1",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-10-23",
+      "date_end": "2026-12-18",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://www.galeriaxx1.pl/relacje-5-praktyki-postrelacyjne/",
+      "source": "bywa.my"
     },
     {
       "title": "Anna Baumgart. HEM",
@@ -444,6 +408,18 @@
       "free": true,
       "url": "https://zacheta.art.pl/pl/wystawy/anna-orbaczewska-i-luze-ruksne-czasorozmycie-rozwazania-nad",
       "source": "Zachęta"
+    },
+    {
+      "title": "Anna Orbaczewska, Luīze Rukšāne. Czasorozmycie – rozważania nad obrazem niegdyś zapis",
+      "venue": "Zachęta – Narodowa Galeria Sztuki",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-10-24",
+      "date_end": "2027-01-10",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/anna-orbaczewska-luize-ruksane-czasorozmycie-rozwazania-nad-obrazem-niegdys-zapis",
+      "source": "artinfo.pl"
     },
     {
       "title": "Spirits (Agata Kus)",
@@ -576,18 +552,6 @@
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/joanna-mrowka-na-szczescie",
       "source": "artinfo.pl"
-    },
-    {
-      "title": "Jakub Czyż",
-      "venue": "Lisowski Gallery",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-06",
-      "date_end": "2026-12-12",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://www.lisowski.gallery/jakub-czyz/",
-      "source": "bywa.my"
     },
     {
       "title": "Fotografie Kasimira Zgoreckiego / Bird Haunts Leny Achtelik",
@@ -938,18 +902,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Not So Far from Yokohama",
-      "venue": "CSW Zamek Ujazdowski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-26",
-      "date_end": "2027-01-10",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://u-jazdowski.pl/program/project-room/otwarty-nabor-dla-artystek-i-artystow/not-so-far-from-yokohama-",
-      "source": "bywa.my"
-    },
-    {
       "title": "Katarzyna Szarek. Aorta",
       "venue": "Galeria Elektor - MIK",
       "city": "Warszawa",
@@ -996,6 +948,18 @@
       "free": true,
       "url": "https://blissgallery.pl/wystawy/pilot-painting-and-filmmaking-every-day/",
       "source": "bywa.my"
+    },
+    {
+      "title": "Piotr Stechura. Not So Far from Yokohama",
+      "venue": "CSW Zamek Ujazdowski",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-11-27",
+      "date_end": "2027-01-10",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://u-jazdowski.pl/program/project-room/otwarty-nabor-dla-artystek-i-artystow/not-so-far-from-yokohama-",
+      "source": "artinfo.pl"
     },
     {
       "title": "Roman Artymowski",
@@ -1298,16 +1262,16 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Gala 80-lecia „13 Muz” połączona z premierą książki Ryszarda Markowa",
-      "venue": "Miejska Galeria Sztuki 13 Muz",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-12",
+      "title": "Dariusz Milczarek. Zanikanie",
+      "venue": "ARTEMIS - Galeria Sztuki",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2026-12-11",
+      "date_end": "2026-12-31",
       "type": "czasowa",
       "free": null,
-      "url": "https://13muz.eu/event/12-12-gala-80-lecia-13-muz-polaczona-z-premiera-ksiazki-ryszarda-markowa/",
-      "source": "13 Muz"
+      "url": "https://artinfo.pl/wydarzenia/dariusz-milczarek-zanikanie",
+      "source": "artinfo.pl"
     },
     {
       "title": "VISCOSITY. Anita Osuch, Dagmara Bugaj",
@@ -1428,6 +1392,18 @@
       "free": null,
       "url": "https://13muz.eu/event/16-12-galeria-foyer-artem-batov-afirmacje-na-bardzo-bardzo-bardzo-dobry-humor-wystawa-plakatu-i-instalacji-artystycznej/",
       "source": "13 Muz"
+    },
+    {
+      "title": "GÓRNA/KOZYRA – Katarzyna Górna, Katarzyna Kozyra",
+      "venue": "Lisowski Gallery",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-18",
+      "date_end": "2027-01-30",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://www.facebook.com/events/1932282101460178/",
+      "source": "bywa.my"
     },
     {
       "title": "09.09.2026 15.10.2026 KULT I TUMULT Ewa Miazek",
