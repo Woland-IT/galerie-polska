@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T07:19:00+01:00",
-  "date_from": "2026-12-13",
-  "date_to": "2027-12-13",
+  "updated_at": "2026-12-16T07:16:27+01:00",
+  "date_from": "2026-12-16",
+  "date_to": "2027-12-16",
   "cities": [
     {
       "id": "warszawa",
@@ -206,6 +206,18 @@
       "source": "artinfo.pl"
     },
     {
+      "title": "Basia Bańda. Półsen",
+      "venue": "TRAFO Trafostacja Sztuki",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-10-09",
+      "date_end": "2027-01-10",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/basia-banda-polsen",
+      "source": "artinfo.pl"
+    },
+    {
       "title": "Aneta Grzeszykowska. Prawie wszystko",
       "venue": "CSW Zamek Ujazdowski",
       "city": "Warszawa",
@@ -230,19 +242,19 @@
       "source": "BWA Wrocław"
     },
     {
-      "title": "29.07.2026 28.08.2026 To, co pozostaje… Andrzej Banachowicz",
-      "venue": "Galeria Test",
-      "city": "Warszawa",
-      "city_id": "warszawa",
+      "title": "Gu-Tang Clan. X",
+      "venue": "Miejska Galeria Sztuki w Łodzi – Galeria Bałucka",
+      "city": "Łódź",
+      "city_id": "lodz",
       "date_start": "2026-10-15",
-      "date_end": "",
+      "date_end": "2026-12-31",
       "type": "czasowa",
       "free": null,
-      "url": "https://www.galeriatest.pl/wystawy/to-co-pozostaje-andrzej-banachowicz/",
-      "source": "Galeria Test"
+      "url": "https://artinfo.pl/wydarzenia/gu-tang-clan-x-7abc80c7-151b-4045-8e7f-91f10d2995a8",
+      "source": "artinfo.pl"
     },
     {
-      "title": "Simone Rueß „Pamięć przestrzeni – BWA Katowice” – podsumowanie rezydencji",
+      "title": "Simone Rueß. Pamięć przestrzeni - podsumowanie rezydencji",
       "venue": "Galeria Sztuki Współczesnej BWA Katowice",
       "city": "Katowice",
       "city_id": "katowice",
@@ -335,18 +347,6 @@
       "type": "czasowa",
       "free": true,
       "url": "https://artinfo.pl/wydarzenia/stanislaw-baj-szczelina-dla-m",
-      "source": "artinfo.pl"
-    },
-    {
-      "title": "Z miłością, SIlybum marianum: WROCŁAW",
-      "venue": "Krupa Gallery",
-      "city": "Wrocław",
-      "city_id": "wroclaw",
-      "date_start": "2026-10-23",
-      "date_end": "2026-12-16",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/z-miloscia-silybum-marianum-wroclaw",
       "source": "artinfo.pl"
     },
     {
@@ -746,18 +746,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "„ISO126P” Dominik Stanisławski",
-      "venue": "Galeria Sztuki Współczesnej BWA Katowice",
-      "city": "Katowice",
-      "city_id": "katowice",
-      "date_start": "2026-11-20",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://bwa.katowice.pl/wystawy/iso126p-dominik-stanislawski/",
-      "source": "BWA Katowice"
-    },
-    {
       "title": "Małgorzata Malwina Niespodziewana. Zafarb",
       "venue": "Jan Fejkiel Gallery",
       "city": "Kraków",
@@ -996,6 +984,18 @@
       "free": null,
       "url": "https://www.gdansk.pl/wiadomosci/Sztuka-wpisana-w-architekture-powojennego-Gdanska-GCSW-przypomina-tworczosc-Andrzeja-Trzaski,a,322874",
       "source": "kultour.pl"
+    },
+    {
+      "title": "Stanisław Fijałkowski. Inkluzywność. Harmonia.",
+      "venue": "Galeria Koncept PKO Banku Polskiego",
+      "city": "Łódź",
+      "city_id": "lodz",
+      "date_start": "2026-12-03",
+      "date_end": "2026-12-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/stanislaw-fijalkowski-inkluzywnosc-harmonia",
+      "source": "artinfo.pl"
     },
     {
       "title": "Tarcze i cienie",
@@ -1346,30 +1346,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Studium z modela – wystawa powarsztatowa",
-      "venue": "Miejska Galeria Sztuki 13 Muz",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://13muz.eu/event/13-12-studium-z-modela-wystawa-powarsztatowa/",
-      "source": "13 Muz"
-    },
-    {
-      "title": "Szczecińska Giełda Płytowa – spotkania kolekcjonerów",
-      "venue": "Miejska Galeria Sztuki 13 Muz",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://13muz.eu/event/13-12-szczecinska-gielda-plytowa-spotkania-kolekcjonerow/",
-      "source": "13 Muz"
-    },
-    {
       "title": "Janek Simon. Powrót czerwonego robota",
       "venue": "Galeria Raster",
       "city": "Warszawa",
@@ -1392,6 +1368,30 @@
       "free": null,
       "url": "https://13muz.eu/event/16-12-galeria-foyer-artem-batov-afirmacje-na-bardzo-bardzo-bardzo-dobry-humor-wystawa-plakatu-i-instalacji-artystycznej/",
       "source": "13 Muz"
+    },
+    {
+      "title": "Krzysztof Klimek. Pole obrazu, obrazy pola",
+      "venue": "Galeria Manifest[o]",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-17",
+      "date_end": "2027-01-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/krzysztof-klimek-pole-obrazu-obrazy-pola",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Studio Debich. Zobaczyć muzykę",
+      "venue": "Miejska Galeria Sztuki w Łodzi – Ośrodek Propagandy Sztuki",
+      "city": "Łódź",
+      "city_id": "lodz",
+      "date_start": "2026-12-17",
+      "date_end": "2027-02-21",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/studio-debich-zobaczyc-muzyke",
+      "source": "artinfo.pl"
     },
     {
       "title": "GÓRNA/KOZYRA – Katarzyna Górna, Katarzyna Kozyra",
@@ -1440,6 +1440,30 @@
       "free": null,
       "url": "https://13muz.eu/event/13-01-galeria-foyer-polina-zarubenko-wykryta-subtelnosc-wystawa-pasteli/",
       "source": "13 Muz"
+    },
+    {
+      "title": "Stanisław Olesiejuk, „Triada” (100. wystawa indywidualna)",
+      "venue": "Galeria PUNKT, Gdańskie Towarzystwo Przyjaciół Sztuki, ul. Chlebnicka 2",
+      "city": "Gdańsk",
+      "city_id": "trojmiasto",
+      "date_start": "2027-01-15",
+      "date_end": "2027-02-15",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/stanislaw-olesiejuk-triada",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Trawa poruszana wiatrem",
+      "venue": "Galeria Miejska Arsenał",
+      "city": "Poznań",
+      "city_id": "poznan",
+      "date_start": "2027-01-15",
+      "date_end": "2027-03-28",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://arsenal.art.pl/wystawa/trawa-poruszana-wiatrem/",
+      "source": "Galeria Miejska Arsenał"
     },
     {
       "title": "Szczecińska Giełda Płytowa – spotkania kolekcjonerów",
