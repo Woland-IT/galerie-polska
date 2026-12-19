@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T07:16:27+01:00",
-  "date_from": "2026-12-16",
-  "date_to": "2027-12-16",
+  "updated_at": "2026-12-19T12:35:44+01:00",
+  "date_from": "2026-12-19",
+  "date_to": "2027-12-19",
   "cities": [
     {
       "id": "warszawa",
@@ -131,18 +131,6 @@
       "type": "czasowa",
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/poza-twarza",
-      "source": "artinfo.pl"
-    },
-    {
-      "title": "Maria Anto. Odważna leniwa",
-      "venue": "lokal_30",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-09-18",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://lokal30.pl/wystawy-aktualna/",
       "source": "artinfo.pl"
     },
     {
@@ -350,18 +338,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Relacje 5: Praktyki postrelacyjne?",
-      "venue": "Galeria XX1",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-23",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://www.galeriaxx1.pl/relacje-5-praktyki-postrelacyjne/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Anna Baumgart. HEM",
       "venue": "CSW Zamek Ujazdowski",
       "city": "Warszawa",
@@ -434,18 +410,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Jacek Maria Stokłosa. Mój Tadeusz Kantor",
-      "venue": "Galeria Starmach",
-      "city": "Kraków",
-      "city_id": "krakow",
-      "date_start": "2026-10-27",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/jacek-maria-stoklosa-moj-tadeusz-kantor",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "Przestrzeń wspólna, przestrzeń własna",
       "venue": "Galeria APS",
       "city": "Warszawa",
@@ -504,30 +468,6 @@
       "free": false,
       "url": "https://zacheta.art.pl/pl/wystawy/susan-hiller-lost-and-found-ikona-brytyjskiego-konceptualizm",
       "source": "Zachęta"
-    },
-    {
-      "title": "Zbiegi. Osobliwość",
-      "venue": "Galeria Brama",
-      "city": "Gliwice",
-      "city_id": "katowice",
-      "date_start": "2026-11-03",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/zbiegi-osobliwosc",
-      "source": "artinfo.pl"
-    },
-    {
-      "title": "Ireneusz Kojło, Jolanta Wołocznik, Ciało pamięta drogę do natury",
-      "venue": "Galeria Test",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-04",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://www.galeriatest.pl/wystawy/__trashed/",
-      "source": "artinfo.pl"
     },
     {
       "title": "Krajobraz z chorobą. Justyna Stasiowska",
@@ -614,7 +554,7 @@
       "source": "BWA Wrocław"
     },
     {
-      "title": "Aleksandra Kubiak. Działania na domach",
+      "title": "Działania na domach",
       "venue": "Galeria Miejska Arsenał",
       "city": "Poznań",
       "city_id": "poznan",
@@ -636,42 +576,6 @@
       "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/oratorium-na-konstytucje-ziemi",
       "source": "CSW Zamek Ujazdowski"
-    },
-    {
-      "title": "Interior 03. Autumn edition - Group Show",
-      "venue": "Galeria R2OT",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-14",
-      "date_end": "2026-12-17",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://www.r2ot.com/blogs/aktualnosci/interior-03-autumn-edition",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Próby Szczelności",
-      "venue": "Galeria MISE EN",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-14",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/proby-szczelnosci",
-      "source": "artinfo.pl"
-    },
-    {
-      "title": "Próby Szczelności",
-      "venue": "Mise en gallery",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-14",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://facebook.com/events/s/oprowadzanie-kuratorskie-po-wy/1073074852441881/",
-      "source": "bywa.my"
     },
     {
       "title": "Kasia Mądalska. Fragmentarium",
@@ -720,18 +624,6 @@
       "free": true,
       "url": "https://galeriawschod.com/exhibitions/herself-gone-throwing/",
       "source": "bywa.my"
-    },
-    {
-      "title": "Dąbrówka Sobocka. Ja. Nagroda im. Witolda Wojtkiewicza 2026",
-      "venue": "Galeria Pryzmat - ZPAP",
-      "city": "Kraków",
-      "city_id": "krakow",
-      "date_start": "2026-11-19",
-      "date_end": "2026-12-17",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/dabrowka-sobocka-ja-nagroda-im-witolda-wojtkiewicza-2026",
-      "source": "artinfo.pl"
     },
     {
       "title": "C.T. Jasper & Joanna Malinowska. Ćwiczenia z nieśmiertelności”",
@@ -1250,18 +1142,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "Joanna Abra. Wild Wild Universe",
-      "venue": "Pragaleria",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-19",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/joanna-abra-wild-wild-universe",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "Dariusz Milczarek. Zanikanie",
       "venue": "ARTEMIS - Galeria Sztuki",
       "city": "Kraków",
@@ -1358,16 +1238,16 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Galeria Foyer – Artem Batov – „Afirmacje na bardzo, bardzo, bardzo dobry humor” – wystawa plakatu i instalacji artystycznej",
-      "venue": "Miejska Galeria Sztuki 13 Muz",
-      "city": "Szczecin",
-      "city_id": "szczecin",
+      "title": "Mariusz Woszczyński. Trwanie",
+      "venue": "Galeria Matka",
+      "city": "Warszawa",
+      "city_id": "warszawa",
       "date_start": "2026-12-16",
-      "date_end": "2027-01-08",
+      "date_end": "2027-01-24",
       "type": "czasowa",
       "free": null,
-      "url": "https://13muz.eu/event/16-12-galeria-foyer-artem-batov-afirmacje-na-bardzo-bardzo-bardzo-dobry-humor-wystawa-plakatu-i-instalacji-artystycznej/",
-      "source": "13 Muz"
+      "url": "https://artinfo.pl/wydarzenia/mariusz-woszczynski-trwanie",
+      "source": "artinfo.pl"
     },
     {
       "title": "Krzysztof Klimek. Pole obrazu, obrazy pola",
@@ -1526,7 +1406,7 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Zuza Golińska, Paweł Olszewski, Iwo Panasiewicz, Piotr Skiba, Jan Eustachy Wolski: Nie zbaczaj z drogi",
+      "title": "Zuza Golińska, Paweł Olszewski, Iwo Panasiewicz, Piotr Skiba: Nie zbaczaj z drogi",
       "venue": "Piktogram",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -1534,7 +1414,7 @@
       "date_end": "2027-03-20",
       "type": "czasowa",
       "free": true,
-      "url": "https://piktogram.org/pl/wystawy/12180-zuza-golinska-pawel-olszewski-iwo-panasiewicz-piotr-skiba-jan-eustachy-wolski-nie-zbaczaj-z-drogi",
+      "url": "https://piktogram.org/pl/wystawy/12180-zuza-golinska-pawel-olszewski-iwo-panasiewicz-piotr-skiba-nie-zbaczaj-z-drogi",
       "source": "bywa.my"
     },
     {
