@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T14:37:56+01:00",
-  "date_from": "2026-12-22",
-  "date_to": "2027-12-22",
+  "updated_at": "2026-12-25T14:09:49+01:00",
+  "date_from": "2026-12-25",
+  "date_to": "2027-12-25",
   "cities": [
     {
       "id": "warszawa",
@@ -134,7 +134,7 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Mirella von Chrupek. Romance au chocolat",
+      "title": "Polski dizajn. Biografia przedmiotu / biografia projektanta",
       "venue": "Galeria Sztuki Współczesnej Bunkier Sztuki",
       "city": "Kraków",
       "city_id": "krakow",
@@ -142,7 +142,7 @@
       "date_end": "2027-01-03",
       "type": "czasowa",
       "free": null,
-      "url": "https://artinfo.pl/wydarzenia/mirella-von-chrupek-romance-au-chocolat",
+      "url": "https://artinfo.pl/wydarzenia/polski-dizajn-biografia-przedmiotu-biografia-projektanta",
       "source": "artinfo.pl"
     },
     {
@@ -201,7 +201,7 @@
       "date_start": "2026-10-09",
       "date_end": "2027-02-07",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/prawie-wszystko",
       "source": "CSW Zamek Ujazdowski"
     },
@@ -242,6 +242,18 @@
       "source": "BWA Katowice"
     },
     {
+      "title": "Paulina Semkowicz. Jezioro Szczęście",
+      "venue": "Gdańskie Centrum Sztuki Współczesnej",
+      "city": "Gdańsk",
+      "city_id": "trojmiasto",
+      "date_start": "2026-10-16",
+      "date_end": "2027-01-03",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/paulina-semkowicz-jezioro-szczescie",
+      "source": "artinfo.pl"
+    },
+    {
       "title": "Karolina Grzywnowicz. Odwrażliwianie",
       "venue": "Zachęta – Narodowa Galeria Sztuki, pl. Małachowskiego 3",
       "city": "Warszawa",
@@ -249,7 +261,7 @@
       "date_start": "2026-10-16",
       "date_end": "2027-01-10",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://zacheta.art.pl/pl/wystawy/odwrazliwianie",
       "source": "Zachęta"
     },
@@ -261,7 +273,7 @@
       "date_start": "2026-10-16",
       "date_end": "2027-01-31",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://zacheta.art.pl/pl/wystawy/alina-szapocznikow-nairy-baghramian",
       "source": "Zachęta"
     },
@@ -309,7 +321,7 @@
       "date_start": "2026-10-22",
       "date_end": "2027-01-30",
       "type": "czasowa",
-      "free": null,
+      "free": true,
       "url": "https://artinfo.pl/wydarzenia/stanislaw-baj-szczelina-dla-m",
       "source": "artinfo.pl"
     },
@@ -321,7 +333,7 @@
       "date_start": "2026-10-23",
       "date_end": "2027-02-28",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/hem",
       "source": "CSW Zamek Ujazdowski"
     },
@@ -333,7 +345,7 @@
       "date_start": "2026-10-23",
       "date_end": "2027-02-28",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/czy-mozna-zaufac-czerwieni",
       "source": "CSW Zamek Ujazdowski"
     },
@@ -345,7 +357,7 @@
       "date_start": "2026-10-24",
       "date_end": "2027-01-10",
       "type": "czasowa",
-      "free": null,
+      "free": true,
       "url": "https://zacheta.art.pl/pl/wystawy/anna-orbaczewska-i-luze-ruksne-czasorozmycie-rozwazania-nad",
       "source": "Zachęta"
     },
@@ -429,7 +441,7 @@
       "date_start": "2026-10-30",
       "date_end": "2027-01-31",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://zacheta.art.pl/pl/wystawy/susan-hiller-lost-and-found-ikona-brytyjskiego-konceptualizm",
       "source": "Zachęta"
     },
@@ -444,6 +456,18 @@
       "free": false,
       "url": "https://u-jazdowski.pl/program/koncerty/krajobraz-z-choroba-",
       "source": "bywa.my"
+    },
+    {
+      "title": "Joanna Mrówka. Na szczęście",
+      "venue": "Galeria CENTRUM – Nowohuckie Centrum Kultury",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2026-11-05",
+      "date_end": "2027-01-03",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/joanna-mrowka-na-szczescie",
+      "source": "artinfo.pl"
     },
     {
       "title": "Fotografie Kasimira Zgoreckiego / Bird Haunts Leny Achtelik",
@@ -525,21 +549,9 @@
       "date_start": "2026-11-13",
       "date_end": "2027-03-28",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/oratorium-na-konstytucje-ziemi",
       "source": "CSW Zamek Ujazdowski"
-    },
-    {
-      "title": "Kasia Mądalska. Fragmentarium",
-      "venue": "Galeria Arttrakt",
-      "city": "Wrocław",
-      "city_id": "wroclaw",
-      "date_start": "2026-11-14",
-      "date_end": "2026-12-23",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/kasia-madalska-fragmentarium",
-      "source": "artinfo.pl"
     },
     {
       "title": "Death by Landscape",
@@ -633,8 +645,8 @@
       "date_start": "2026-11-20",
       "date_end": "2027-01-16",
       "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/piotr-c-kowalski-stopniowa-utrata-kontroli",
+      "free": true,
+      "url": "https://bwawarszawa.pl/pck/",
       "source": "artinfo.pl"
     },
     {
@@ -645,8 +657,8 @@
       "date_start": "2026-11-20",
       "date_end": "2027-01-23",
       "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/honza-zamojski-early-greys-selected-drawing-works-16-26",
+      "free": true,
+      "url": "https://www.galeriafoksal.pl/wystawy/home/",
       "source": "artinfo.pl"
     },
     {
@@ -705,8 +717,8 @@
       "date_start": "2026-11-21",
       "date_end": "2027-01-16",
       "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/kama-kicinska-wstyd",
+      "free": true,
+      "url": "https://www.hosgallery.pl/wstyd",
       "source": "artinfo.pl"
     },
     {
@@ -734,18 +746,6 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Trolley problem",
-      "venue": "Galeria Przeciąg",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-27",
-      "date_end": "2026-12-23",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://galeriaprzeciag.pl/pl/wystawy/12034-trolley-problem",
-      "source": "bywa.my"
-    },
-    {
       "title": "Pilot, Painting and Filmmaking Every Day",
       "venue": "Bliss Gallery",
       "city": "Warszawa",
@@ -765,8 +765,8 @@
       "date_start": "2026-11-27",
       "date_end": "2027-01-10",
       "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/piotr-stachura-not-so-far-from-yokohama",
+      "free": false,
+      "url": "https://u-jazdowski.pl/program/project-room/otwarty-nabor-dla-artystek-i-artystow/not-so-far-from-yokohama-",
       "source": "artinfo.pl"
     },
     {
@@ -789,7 +789,7 @@
       "date_start": "2026-11-27",
       "date_end": "2027-02-14",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://zacheta.art.pl/pl/wystawy/tobias-zielony-jak-widziec-w-ciemnosci",
       "source": "Zachęta"
     },
@@ -890,7 +890,7 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Wracaj Kwiecie do domu swojego",
+      "title": "Aleksandra Winnicka. Wracaj Kwiecie do domu swojego",
       "venue": "Galeria Miejska Arsenał",
       "city": "Poznań",
       "city_id": "poznan",
@@ -969,8 +969,8 @@
       "date_start": "2026-12-05",
       "date_end": "2027-02-27",
       "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/igor-kubik-shape-of-time",
+      "free": true,
+      "url": "https://leto.pl/pl/wystawy/803-igor-kubik-shape-of-time?offset=1",
       "source": "artinfo.pl"
     },
     {
@@ -1005,21 +1005,9 @@
       "date_start": "2026-12-09",
       "date_end": "2027-01-20",
       "type": "czasowa",
-      "free": null,
+      "free": true,
       "url": "https://www.galeriatest.pl/wystawy/portret-artysty-joanna-lohn-zajac/",
       "source": "Galeria Test"
-    },
-    {
-      "title": "Trzy poziomy wrażliwości. Magdalena Kępka, Barbara Kieca i Anita Zofia Siuda",
-      "venue": "Galeria (-1), Centrum Olimpijskie - PKOI",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-10",
-      "date_end": "2026-12-23",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/trzy-poziomy-wrazliwosci-magdalena-kepka-barbara-kieca-i-anita-zofia-siuda",
-      "source": "artinfo.pl"
     },
     {
       "title": "Artur Cieślar / Zbigniew Bury",
@@ -1106,6 +1094,18 @@
       "source": "artinfo.pl"
     },
     {
+      "title": "„Tuż obok”",
+      "venue": "Galeria Apteka Sztuki",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-12",
+      "date_end": "2027-01-23",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://aptekasztuki.eu/tuz-obok-1/",
+      "source": "bywa.my"
+    },
+    {
       "title": "Jacek Sroka. Ćwiczenia autobiograficzne 1982-2026",
       "venue": "Galeria CENTRUM – Nowohuckie Centrum Kultury",
       "city": "Kraków",
@@ -1137,8 +1137,8 @@
       "date_start": "2026-12-12",
       "date_end": "2027-02-06",
       "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/martyna-kielesinska-cyryl-polaczek-raz-dwa-trzy-piec-cztery",
+      "free": true,
+      "url": "https://galeriamonopol.pl/pl/raz-dwa-trzy-piec-cztery/",
       "source": "artinfo.pl"
     },
     {
@@ -1149,8 +1149,8 @@
       "date_start": "2026-12-13",
       "date_end": "2027-02-13",
       "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/janek-simon-powrot-czerwonego-robota",
+      "free": true,
+      "url": "https://rastergallery.com/wystawy/janek-simon-powrot-czerwonego-robota/",
       "source": "artinfo.pl"
     },
     {
@@ -1384,6 +1384,7 @@
   ],
   "sources_ok": [
     "artinfo.pl",
+    "bywa.my",
     "kultour.pl",
     "Zachęta",
     "CSW Zamek Ujazdowski",
@@ -1394,12 +1395,9 @@
     "13 Muz"
   ],
   "sources_failed": [
-    "bywa.my",
     "Galeria Miejska we Wrocławiu",
     "Kordegarda",
     "Galeria XX1"
   ],
-  "stale_sources": [
-    "bywa.my"
-  ]
+  "stale_sources": []
 }
