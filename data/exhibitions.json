@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T14:09:49+01:00",
-  "date_from": "2026-12-25",
-  "date_to": "2027-12-25",
+  "updated_at": "2026-12-28T16:42:57+01:00",
+  "date_from": "2026-12-28",
+  "date_to": "2027-12-28",
   "cities": [
     {
       "id": "warszawa",
@@ -131,6 +131,18 @@
       "type": "czasowa",
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/poza-twarza",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Mirella von Chrupek. Romance au chocolat",
+      "venue": "Galeria Sztuki Współczesnej Bunkier Sztuki",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2026-09-23",
+      "date_end": "2027-01-03",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/mirella-von-chrupek-romance-au-chocolat",
       "source": "artinfo.pl"
     },
     {
@@ -386,18 +398,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Przestrzeń wspólna, przestrzeń własna",
-      "venue": "Galeria APS",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-27",
-      "date_end": "2026-12-27",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/przestrzen-wspolna-przestrzen-wlasna",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "Traktor czy reaktor. Energia, praca i utopia po postępie",
       "venue": "BWA Wrocław – Studio",
       "city": "Wrocław",
@@ -503,18 +503,6 @@
       "type": "czasowa",
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/terra-cognita-9300da4d-8aae-458f-84d6-a2957e93a013",
-      "source": "artinfo.pl"
-    },
-    {
-      "title": "Monika Zawadzka. Dolne, obecne!",
-      "venue": "Gdańskie Centrum Sztuki Współczesnej",
-      "city": "Gdańsk",
-      "city_id": "trojmiasto",
-      "date_start": "2026-11-06",
-      "date_end": "2027-01-17",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/monika-zawadzka-dolne-obecne",
       "source": "artinfo.pl"
     },
     {
@@ -986,18 +974,6 @@
       "source": "BWA Wrocław"
     },
     {
-      "title": "Michał Czuba. Tam gdzie człowiek nie sięgnie",
-      "venue": "Miejska Galeria Sztuki MM",
-      "city": "Chorzów",
-      "city_id": "katowice",
-      "date_start": "2026-12-07",
-      "date_end": "2026-12-28",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/michal-czuba-tam-gdzie-czlowiek-nie-siegnie",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "20.01.2027 24.02.2027 Tajemnica kąta prostego – Jacek Dyrzyński",
       "venue": "Galeria Test",
       "city": "Warszawa",
@@ -1058,16 +1034,16 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "VISCOSITY. Anita Osuch, Dagmara Bugaj",
-      "venue": "Galeria WY",
-      "city": "Łódź",
-      "city_id": "lodz",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-27",
+      "title": "Choinka w polskim stroju 1909–1939",
+      "venue": "Kordegarda. Galeria NCK",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-11",
+      "date_end": "2027-01-31",
       "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/viscosity-anita-osuch-dagmara-bugaj",
-      "source": "artinfo.pl"
+      "free": true,
+      "url": "https://kordegarda.org/wystawa/choinka-w-polskim-stroju-1909-1939/",
+      "source": "bywa.my"
     },
     {
       "title": "Justyna Łuczaj Salej. PRESENCE ABSENCE",
@@ -1259,6 +1235,18 @@
       "type": "czasowa",
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/stanislaw-olesiejuk-triada",
+      "source": "artinfo.pl"
+    },
+    {
+      "title": "Bowling Alone",
+      "venue": "Van Rij Gallery",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-15",
+      "date_end": "2027-03-04",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/bowling-alone",
       "source": "artinfo.pl"
     },
     {
