@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T16:42:57+01:00",
-  "date_from": "2026-12-28",
-  "date_to": "2027-12-28",
+  "updated_at": "2026-12-31T14:59:28+01:00",
+  "date_from": "2026-12-31",
+  "date_to": "2027-12-31",
   "cities": [
     {
       "id": "warszawa",
@@ -55,7 +55,7 @@
       "city": "Katowice",
       "city_id": "katowice",
       "date_start": "2026-03-03",
-      "date_end": "2026-12-31",
+      "date_end": "2027-01-10",
       "type": "czasowa",
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/aleka-polis-lawica/",
@@ -67,7 +67,7 @@
       "city": "Katowice",
       "city_id": "katowice",
       "date_start": "2026-03-28",
-      "date_end": "2026-12-31",
+      "date_end": "2027-01-10",
       "type": "czasowa",
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/jan-pfeiffer-punkty-wsparcia/",
@@ -79,7 +79,7 @@
       "city": "Katowice",
       "city_id": "katowice",
       "date_start": "2026-04-14",
-      "date_end": "2026-12-31",
+      "date_end": "2027-01-10",
       "type": "czasowa",
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/mariia-lemperk-pain-game/",
@@ -91,7 +91,7 @@
       "city": "Katowice",
       "city_id": "katowice",
       "date_start": "2026-04-29",
-      "date_end": "2026-12-31",
+      "date_end": "2027-01-10",
       "type": "czasowa",
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/workers-of-the-artworld-unite-rafal-jakubowicz-zapowiedz/",
@@ -230,30 +230,6 @@
       "source": "BWA Wrocław"
     },
     {
-      "title": "Gu-Tang Clan. X",
-      "venue": "Miejska Galeria Sztuki w Łodzi – Galeria Bałucka",
-      "city": "Łódź",
-      "city_id": "lodz",
-      "date_start": "2026-10-15",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/gu-tang-clan-x-7abc80c7-151b-4045-8e7f-91f10d2995a8",
-      "source": "artinfo.pl"
-    },
-    {
-      "title": "Simone Rueß. Pamięć przestrzeni - podsumowanie rezydencji",
-      "venue": "Galeria Sztuki Współczesnej BWA Katowice",
-      "city": "Katowice",
-      "city_id": "katowice",
-      "date_start": "2026-10-16",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://bwa.katowice.pl/wystawy/simone-rues-pamiec-przestrzeni-bwa-katowice-otwarcie-wystawy/",
-      "source": "BWA Katowice"
-    },
-    {
       "title": "Paulina Semkowicz. Jezioro Szczęście",
       "venue": "Gdańskie Centrum Sztuki Współczesnej",
       "city": "Gdańsk",
@@ -264,6 +240,18 @@
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/paulina-semkowicz-jezioro-szczescie",
       "source": "artinfo.pl"
+    },
+    {
+      "title": "Simone Rueß „Pamięć przestrzeni – BWA Katowice”",
+      "venue": "Galeria Sztuki Współczesnej BWA Katowice",
+      "city": "Katowice",
+      "city_id": "katowice",
+      "date_start": "2026-10-16",
+      "date_end": "2027-01-10",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://bwa.katowice.pl/wystawy/simone-rues-pamiec-przestrzeni-bwa-katowice-otwarcie-wystawy/",
+      "source": "BWA Katowice"
     },
     {
       "title": "Karolina Grzywnowicz. Odwrażliwianie",
@@ -326,7 +314,7 @@
       "source": "artinfo.pl"
     },
     {
-      "title": "Stanisław Baj. Szczelina, dla M...",
+      "title": "Stanisław Baj - Szczelina, dla M...",
       "venue": "Galeria aTAK",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -334,8 +322,8 @@
       "date_end": "2027-01-30",
       "type": "czasowa",
       "free": true,
-      "url": "https://artinfo.pl/wydarzenia/stanislaw-baj-szczelina-dla-m",
-      "source": "artinfo.pl"
+      "url": "https://atak.art.pl/pl/",
+      "source": "bywa.my"
     },
     {
       "title": "Anna Baumgart. HEM",
@@ -506,6 +494,18 @@
       "source": "artinfo.pl"
     },
     {
+      "title": "Monika Zawadzka. Dolne, obecne!",
+      "venue": "Gdańskie Centrum Sztuki Współczesnej",
+      "city": "Gdańsk",
+      "city_id": "trojmiasto",
+      "date_start": "2026-11-06",
+      "date_end": "2027-01-17",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://artinfo.pl/wydarzenia/monika-zawadzka-dolne-obecne",
+      "source": "artinfo.pl"
+    },
+    {
       "title": "Kocham Cię Życie – wystawa Agnieszki Chojnackiej",
       "venue": "BWA Wrocław Główny, galeria G3, ul. Piłsudskiego 105",
       "city": "Wrocław",
@@ -595,10 +595,22 @@
       "city": "Katowice",
       "city_id": "katowice",
       "date_start": "2026-11-20",
-      "date_end": "2026-12-31",
+      "date_end": "2027-01-10",
       "type": "czasowa",
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/klinika-hydroseksualna-iii-romans-z-nie-rzeka-2/",
+      "source": "BWA Katowice"
+    },
+    {
+      "title": "Matej Vakula „Jasny Dom”",
+      "venue": "Galeria Sztuki Współczesnej BWA Katowice",
+      "city": "Katowice",
+      "city_id": "katowice",
+      "date_start": "2026-11-20",
+      "date_end": "2027-01-10",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://bwa.katowice.pl/wystawy/jasny-dom/",
       "source": "BWA Katowice"
     },
     {
@@ -607,7 +619,7 @@
       "city": "Katowice",
       "city_id": "katowice",
       "date_start": "2026-11-20",
-      "date_end": "2026-12-31",
+      "date_end": "2027-01-10",
       "type": "czasowa",
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/milosc-i-medycyna-patrycja-orzechowska/",
@@ -619,7 +631,7 @@
       "city": "Katowice",
       "city_id": "katowice",
       "date_start": "2026-11-20",
-      "date_end": "2026-12-31",
+      "date_end": "2027-01-10",
       "type": "czasowa",
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/swietlicowanie/",
@@ -684,18 +696,6 @@
       "free": null,
       "url": "https://artinfo.pl/wydarzenia/elzbieta-kraj-janusz-karbowniczek-dialog",
       "source": "artinfo.pl"
-    },
-    {
-      "title": "Matej Vakula „Jasny Dom”",
-      "venue": "Galeria Sztuki Współczesnej BWA Katowice",
-      "city": "Katowice",
-      "city_id": "katowice",
-      "date_start": "2026-11-20",
-      "date_end": "",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://bwa.katowice.pl/wystawy/jasny-dom/",
-      "source": "BWA Katowice"
     },
     {
       "title": "Kama Kicińska. Wstyd",
@@ -792,18 +792,6 @@
       "free": null,
       "url": "https://www.gdansk.pl/wiadomosci/Sztuka-wpisana-w-architekture-powojennego-Gdanska-GCSW-przypomina-tworczosc-Andrzeja-Trzaski,a,322874",
       "source": "kultour.pl"
-    },
-    {
-      "title": "Stanisław Fijałkowski. Inkluzywność. Harmonia.",
-      "venue": "Galeria Koncept PKO Banku Polskiego",
-      "city": "Łódź",
-      "city_id": "lodz",
-      "date_start": "2026-12-03",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/stanislaw-fijalkowski-inkluzywnosc-harmonia",
-      "source": "artinfo.pl"
     },
     {
       "title": "Tarcze i cienie",
@@ -1022,18 +1010,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "Dariusz Milczarek. Zanikanie",
-      "venue": "ARTEMIS - Galeria Sztuki",
-      "city": "Kraków",
-      "city_id": "krakow",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://artinfo.pl/wydarzenia/dariusz-milczarek-zanikanie",
-      "source": "artinfo.pl"
-    },
-    {
       "title": "Choinka w polskim stroju 1909–1939",
       "venue": "Kordegarda. Galeria NCK",
       "city": "Warszawa",
@@ -1147,7 +1123,7 @@
       "city": "Katowice",
       "city_id": "katowice",
       "date_start": "2026-12-17",
-      "date_end": "2026-12-31",
+      "date_end": "2027-01-10",
       "type": "czasowa",
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/swieto-przemienienia/",
@@ -1334,6 +1310,30 @@
       "source": "BWA Wrocław"
     },
     {
+      "title": "Galeria Foyer – Jagoda Branicka „Portret inspiracji” – prace w technice mieszanej",
+      "venue": "Miejska Galeria Sztuki 13 Muz",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2027-02-03",
+      "date_end": "2027-03-05",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://13muz.eu/event/03-02-galeria-foyer-jagoda-branicka-portret-inspiracji-prace-w-technice-mieszanej/",
+      "source": "13 Muz"
+    },
+    {
+      "title": "Galeria Enter – „Tymczasem w Afryce” – Medycy dla Kenii – wystawa fotografii",
+      "venue": "Miejska Galeria Sztuki 13 Muz",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2027-02-04",
+      "date_end": "2027-02-06",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://13muz.eu/event/04-02-galeria-enter-tymczasem-w-afryce-medycy-dla-kenii-wystawa-fotografii/",
+      "source": "13 Muz"
+    },
+    {
       "title": "Zuza Golińska, Paweł Olszewski, Iwo Panasiewicz, Piotr Skiba: Nie zbaczaj z drogi",
       "venue": "Piktogram",
       "city": "Warszawa",
@@ -1344,6 +1344,30 @@
       "free": true,
       "url": "https://piktogram.org/pl/wystawy/12180-zuza-golinska-pawel-olszewski-iwo-panasiewicz-piotr-skiba-nie-zbaczaj-z-drogi",
       "source": "bywa.my"
+    },
+    {
+      "title": "Szczecińska Giełda Płytowa – spotkania kolekcjonerów",
+      "venue": "Miejska Galeria Sztuki 13 Muz",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2027-02-07",
+      "date_end": "2027-02-07",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://13muz.eu/event/07-02-szczecinska-gielda-plytowa-spotkania-kolekcjonerow/",
+      "source": "13 Muz"
+    },
+    {
+      "title": "RanyJulek! Gdzie to palto?! czyli wspomnienia RUMianego szatniarza – spektakl kabaretowy",
+      "venue": "Miejska Galeria Sztuki 13 Muz",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2027-02-08",
+      "date_end": "2027-02-08",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://13muz.eu/event/08-02-ranyjulek-gdzie-to-palto-czyli-wspomnienia-rumianego-szatniarza-spektakl-kabaretowy/",
+      "source": "13 Muz"
     },
     {
       "title": "Frauengold",
