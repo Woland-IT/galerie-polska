@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T14:59:28+01:00",
-  "date_from": "2026-12-31",
-  "date_to": "2027-12-31",
+  "updated_at": "2027-01-01T15:36:21+01:00",
+  "date_from": "2027-01-01",
+  "date_to": "2028-05-07",
   "cities": [
     {
       "id": "warszawa",
@@ -38,7 +38,7 @@
   ],
   "events": [
     {
-      "title": "{Monolit}",
+      "title": "{ Monolit }",
       "venue": "CSW Zamek Ujazdowski",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -47,7 +47,7 @@
       "type": "czasowa",
       "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/-monolit-",
-      "source": "bywa.my"
+      "source": "CSW Zamek Ujazdowski"
     },
     {
       "title": "Aleka Polis „ŁAWICA”",
@@ -95,30 +95,6 @@
       "type": "czasowa",
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/workers-of-the-artworld-unite-rafal-jakubowicz-zapowiedz/",
-      "source": "BWA Katowice"
-    },
-    {
-      "title": "Sanktuarium Baranka",
-      "venue": "Galeria Sztuki Współczesnej BWA Katowice",
-      "city": "Katowice",
-      "city_id": "katowice",
-      "date_start": "2026-06-22",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://bwa.katowice.pl/wystawy/sanktuarium-baranka/",
-      "source": "BWA Katowice"
-    },
-    {
-      "title": "LIOS labs „Laboratorium Pustynnej Wyobraźni”",
-      "venue": "Galeria Sztuki Współczesnej BWA Katowice",
-      "city": "Katowice",
-      "city_id": "katowice",
-      "date_start": "2026-07-26",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://bwa.katowice.pl/wystawy/lios-labs-laboratorium-pustynnej-wyobrazni/",
       "source": "BWA Katowice"
     },
     {
@@ -794,18 +770,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Tarcze i cienie",
-      "venue": "Galeria Studio",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-03",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://teatrstudio.pl/pl/galeria/wystawy/tarcze-i-cienie/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Helena Stiasny. Strzelaj",
       "venue": "Galeria Artinfo",
       "city": "Warszawa",
@@ -1382,6 +1346,30 @@
       "source": "artinfo.pl"
     },
     {
+      "title": "Tarik Kiswanson",
+      "venue": "CSW Zamek Ujazdowski",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-04-09",
+      "date_end": "2027-08-22",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://u-jazdowski.pl/program/wystawy/tarik-kiswanson",
+      "source": "CSW Zamek Ujazdowski"
+    },
+    {
+      "title": "Rośliny i wojna",
+      "venue": "CSW Zamek Ujazdowski",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-04-23",
+      "date_end": "2027-08-08",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://u-jazdowski.pl/program/wystawy/rosliny-i-wojna",
+      "source": "CSW Zamek Ujazdowski"
+    },
+    {
       "title": "20 Międzynarodowa Wystawa Architektury – La Biennale di Venezia",
       "venue": "Pawilon Polski na Międzynarodowej Wystawie Architektury – La Biennale di Venezia Pawilon Polski na Międzynarodowej Wystawie Architektury – La Biennale di Venezia",
       "city": "Warszawa",
@@ -1392,6 +1380,54 @@
       "free": null,
       "url": "https://zacheta.art.pl/pl/wystawy/20-miedzynarodowa-wystawa-architektury-la-biennale-di-venezi",
       "source": "Zachęta"
+    },
+    {
+      "title": "Nagrody przyznawane w polu sztuk wizualnych",
+      "venue": "CSW Zamek Ujazdowski",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-06-25",
+      "date_end": "2027-10-17",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://u-jazdowski.pl/program/wystawy/nagrody-przyznawane-w-polu-sztuk-wizualnych",
+      "source": "CSW Zamek Ujazdowski"
+    },
+    {
+      "title": "Julita Wójcik",
+      "venue": "CSW Zamek Ujazdowski",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-09-17",
+      "date_end": "2028-01-17",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://u-jazdowski.pl/program/wystawy/julita-wojcik-",
+      "source": "CSW Zamek Ujazdowski"
+    },
+    {
+      "title": "Olga Micińska",
+      "venue": "CSW Zamek Ujazdowski",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-09-17",
+      "date_end": "2028-01-17",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://u-jazdowski.pl/program/wystawy/olga-micinska",
+      "source": "CSW Zamek Ujazdowski"
+    },
+    {
+      "title": "Toposy kobiecości lat 80 . w obiegu sztuki współczesnej",
+      "venue": "CSW Zamek Ujazdowski",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-12-03",
+      "date_end": "2028-05-07",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://u-jazdowski.pl/program/wystawy/wata-mieso-toposy-kobiecosci-lat-80-w-obiegu-sztuki-wspolczesnej",
+      "source": "CSW Zamek Ujazdowski"
     }
   ],
   "sources_ok": [

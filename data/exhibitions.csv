@@ -1,11 +1,9 @@
 title,venue,city,city_id,date_start,date_end,type,free,url,source
-{Monolit},CSW Zamek Ujazdowski,Warszawa,warszawa,2026-01-01,2027-01-31,czasowa,0,https://u-jazdowski.pl/program/wystawy/-monolit-,bywa.my
+{ Monolit },CSW Zamek Ujazdowski,Warszawa,warszawa,2026-01-01,2027-01-31,czasowa,0,https://u-jazdowski.pl/program/wystawy/-monolit-,CSW Zamek Ujazdowski
 Aleka Polis „ŁAWICA”,Galeria Sztuki Współczesnej BWA Katowice,Katowice,katowice,2026-03-03,2027-01-10,czasowa,,https://bwa.katowice.pl/wystawy/aleka-polis-lawica/,BWA Katowice
 Jan Pfeiffer „PUNKTY WSPARCIA”,Galeria Sztuki Współczesnej BWA Katowice,Katowice,katowice,2026-03-28,2027-01-10,czasowa,,https://bwa.katowice.pl/wystawy/jan-pfeiffer-punkty-wsparcia/,BWA Katowice
 mariia lemperk „PAIN GAME”,Galeria Sztuki Współczesnej BWA Katowice,Katowice,katowice,2026-04-14,2027-01-10,czasowa,,https://bwa.katowice.pl/wystawy/mariia-lemperk-pain-game/,BWA Katowice
 WORKERS OF THE ARTWORLD UNITE! Rafał Jakubowicz,Galeria Sztuki Współczesnej BWA Katowice,Katowice,katowice,2026-04-29,2027-01-10,czasowa,,https://bwa.katowice.pl/wystawy/workers-of-the-artworld-unite-rafal-jakubowicz-zapowiedz/,BWA Katowice
-Sanktuarium Baranka,Galeria Sztuki Współczesnej BWA Katowice,Katowice,katowice,2026-06-22,2026-12-31,czasowa,,https://bwa.katowice.pl/wystawy/sanktuarium-baranka/,BWA Katowice
-LIOS labs „Laboratorium Pustynnej Wyobraźni”,Galeria Sztuki Współczesnej BWA Katowice,Katowice,katowice,2026-07-26,2026-12-31,czasowa,,https://bwa.katowice.pl/wystawy/lios-labs-laboratorium-pustynnej-wyobrazni/,BWA Katowice
 Poza twarzą,"Pop Culture Gallery, Stary Browar",Poznań,poznan,2026-09-10,2027-02-10,czasowa,,https://artinfo.pl/wydarzenia/poza-twarza,artinfo.pl
 Mirella von Chrupek. Romance au chocolat,Galeria Sztuki Współczesnej Bunkier Sztuki,Kraków,krakow,2026-09-23,2027-01-03,czasowa,,https://artinfo.pl/wydarzenia/mirella-von-chrupek-romance-au-chocolat,artinfo.pl
 Polski dizajn. Biografia przedmiotu / biografia projektanta,Galeria Sztuki Współczesnej Bunkier Sztuki,Kraków,krakow,2026-09-23,2027-01-03,czasowa,,https://artinfo.pl/wydarzenia/polski-dizajn-biografia-przedmiotu-biografia-projektanta,artinfo.pl
@@ -62,7 +60,6 @@ Piotr Stechura. Not So Far from Yokohama,CSW Zamek Ujazdowski,Warszawa,warszawa,
 Roman Artymowski,Galeria Aspekty,Warszawa,warszawa,2026-11-27,2027-01-15,czasowa,1,https://www.aspektygallery.pl/wystawa/roman-artymowski,bywa.my
 Tobias Zielony. Jak widzieć w ciemności?,Zachęta – Narodowa Galeria Sztuki,Warszawa,warszawa,2026-11-27,2027-02-14,czasowa,0,https://zacheta.art.pl/pl/wystawy/tobias-zielony-jak-widziec-w-ciemnosci,Zachęta
 Andrzej Trzaska: sztuka w architekturze powojennego Gdańska,"Gdańskie Centrum Sztuki Współczesnej, ul. Powroźnicza 13/15",Gdańsk,trojmiasto,2026-11-27,2027-03-14,czasowa,,"https://www.gdansk.pl/wiadomosci/Sztuka-wpisana-w-architekture-powojennego-Gdanska-GCSW-przypomina-tworczosc-Andrzeja-Trzaski,a,322874",kultour.pl
-Tarcze i cienie,Galeria Studio,Warszawa,warszawa,2026-12-03,2026-12-31,czasowa,0,https://teatrstudio.pl/pl/galeria/wystawy/tarcze-i-cienie/,bywa.my
 Helena Stiasny. Strzelaj,Galeria Artinfo,Warszawa,warszawa,2026-12-03,2027-01-08,czasowa,,https://artinfo.pl/wydarzenia/helena-stiasny-strzelaj,artinfo.pl
 Haiti - królestwo malarstwa naiwnego,Galeria Stalowa,Warszawa,warszawa,2026-12-03,2027-01-09,czasowa,1,https://galeriastalowa.pl/pl/308__haiti-krolestwo-malarstwa-naiwnego,bywa.my
 Niepewność,Galeria Wozownia 1/5 Uniwersytetu Łódzkiego,Łódź,lodz,2026-12-03,2027-01-31,czasowa,,https://artinfo.pl/wydarzenia/niepewnosc,artinfo.pl
@@ -111,4 +108,10 @@ Galeria Enter – „Tymczasem w Afryce” – Medycy dla Kenii – wystawa foto
 Szczecińska Giełda Płytowa – spotkania kolekcjonerów,Miejska Galeria Sztuki 13 Muz,Szczecin,szczecin,2027-02-07,2027-02-07,czasowa,,https://13muz.eu/event/07-02-szczecinska-gielda-plytowa-spotkania-kolekcjonerow/,13 Muz
 RanyJulek! Gdzie to palto?! czyli wspomnienia RUMianego szatniarza – spektakl kabaretowy,Miejska Galeria Sztuki 13 Muz,Szczecin,szczecin,2027-02-08,2027-02-08,czasowa,,https://13muz.eu/event/08-02-ranyjulek-gdzie-to-palto-czyli-wspomnienia-rumianego-szatniarza-spektakl-kabaretowy/,13 Muz
 Frauengold,Centrum Sztuki Współczesnej Kronika,Bytom,katowice,2027-03-20,2027-05-21,czasowa,,https://artinfo.pl/wydarzenia/frauengold,artinfo.pl
+Tarik Kiswanson,CSW Zamek Ujazdowski,Warszawa,warszawa,2027-04-09,2027-08-22,czasowa,0,https://u-jazdowski.pl/program/wystawy/tarik-kiswanson,CSW Zamek Ujazdowski
+Rośliny i wojna,CSW Zamek Ujazdowski,Warszawa,warszawa,2027-04-23,2027-08-08,czasowa,0,https://u-jazdowski.pl/program/wystawy/rosliny-i-wojna,CSW Zamek Ujazdowski
 20 Międzynarodowa Wystawa Architektury – La Biennale di Venezia,Pawilon Polski na Międzynarodowej Wystawie Architektury – La Biennale di Venezia Pawilon Polski na Międzynarodowej Wystawie Architektury – La Biennale di Venezia,Warszawa,warszawa,2027-05-08,2027-11-21,czasowa,,https://zacheta.art.pl/pl/wystawy/20-miedzynarodowa-wystawa-architektury-la-biennale-di-venezi,Zachęta
+Nagrody przyznawane w polu sztuk wizualnych,CSW Zamek Ujazdowski,Warszawa,warszawa,2027-06-25,2027-10-17,czasowa,,https://u-jazdowski.pl/program/wystawy/nagrody-przyznawane-w-polu-sztuk-wizualnych,CSW Zamek Ujazdowski
+Julita Wójcik,CSW Zamek Ujazdowski,Warszawa,warszawa,2027-09-17,2028-01-17,czasowa,,https://u-jazdowski.pl/program/wystawy/julita-wojcik-,CSW Zamek Ujazdowski
+Olga Micińska,CSW Zamek Ujazdowski,Warszawa,warszawa,2027-09-17,2028-01-17,czasowa,,https://u-jazdowski.pl/program/wystawy/olga-micinska,CSW Zamek Ujazdowski
+Toposy kobiecości lat 80 . w obiegu sztuki współczesnej,CSW Zamek Ujazdowski,Warszawa,warszawa,2027-12-03,2028-05-07,czasowa,,https://u-jazdowski.pl/program/wystawy/wata-mieso-toposy-kobiecosci-lat-80-w-obiegu-sztuki-wspolczesnej,CSW Zamek Ujazdowski
